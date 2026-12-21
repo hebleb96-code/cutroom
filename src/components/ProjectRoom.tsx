@@ -11,7 +11,7 @@ type Milestone = {
   checklist: { item: string; done: boolean }[];
 };
 
-export function ProjectRoom({ projectId, milestones }: { projectId: string; milestones: Milestone[] }) {
+export function ProjectRoom({ projectId, milestones, canEdit = true }: { projectId: string; milestones: Milestone[]; canEdit?: boolean }) {
   const [rows, setRows] = useState(milestones);
   const [status, setStatus] = useState("");
 
@@ -61,17 +61,19 @@ export function ProjectRoom({ projectId, milestones }: { projectId: string; mile
                 type="button"
                 role="checkbox"
                 aria-checked={item.done}
-                onClick={() => toggle(row.id, item.item)}
+                onClick={() => { if (canEdit) toggle(row.id, item.item); }}
               >
                 <span className="box" />
                 {item.item}
               </button>
             ))}
           </div>
-          <div className="row-actions" style={{ marginTop: 12 }}>
-            <button className="btn accent" type="button" onClick={() => update(row.id, "approve")}>Approve and release</button>
-            <button className="btn ghost" type="button" onClick={() => update(row.id, "hold")}>Keep held</button>
-          </div>
+          {canEdit ? (
+            <div className="row-actions" style={{ marginTop: 12 }}>
+              <button className="btn accent" type="button" onClick={() => update(row.id, "approve")}>Approve and release</button>
+              <button className="btn ghost" type="button" onClick={() => update(row.id, "hold")}>Keep held</button>
+            </div>
+          ) : null}
         </article>
       ))}
       {status ? <p>{status}</p> : null}

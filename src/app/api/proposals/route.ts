@@ -5,7 +5,11 @@ import { paidSupply, requireSession } from "@/lib/session";
 export async function GET(req: Request) {
   await requireSession();
   const jobId = new URL(req.url).searchParams.get("jobId") ?? "";
-  const proposals = await sql("select * from proposals where job_id = $1 order by created_at asc", [jobId]);
+  const proposals = await sql(
+    `select id, supplier_name, unit_price, project_quote, sample_lead_days, bulk_lead_days, moq, pitch
+     from proposals where job_id = $1 order by created_at asc`,
+    [jobId],
+  );
   return NextResponse.json({ proposals });
 }
 

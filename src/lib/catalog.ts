@@ -66,7 +66,11 @@ export async function listSuppliers(filters: {
   specialty?: string;
 }) {
   await ensureSeeded();
-  const rows = await sql<SupplierRow>("select * from suppliers order by cloth_hunt desc, name asc");
+  const rows = await sql<SupplierRow>(
+    `select slug, name, role, roles, categories, specialties, location, country, website, phone, moq, lead_time, terms,
+            description, source, source_url, verification, verification_label, cloth_hunt
+     from suppliers order by cloth_hunt desc, name asc`,
+  );
   const q = (filters.q ?? "").trim().toLowerCase();
   return rows.map(mapSupplier).filter((s) => {
     if (filters.role && filters.role !== "all" && !s.roles.includes(filters.role as RoleId) && s.role !== filters.role) return false;
@@ -91,7 +95,12 @@ export async function listSuppliers(filters: {
 
 export async function getSupplier(slug: string) {
   await ensureSeeded();
-  const rows = await sql<SupplierRow>("select * from suppliers where slug = $1", [slug]);
+  const rows = await sql<SupplierRow>(
+    `select slug, name, role, roles, categories, specialties, location, country, website, phone, moq, lead_time, terms,
+            description, source, source_url, verification, verification_label, cloth_hunt
+     from suppliers where slug = $1`,
+    [slug],
+  );
   return rows[0] ? mapSupplier(rows[0]) : null;
 }
 

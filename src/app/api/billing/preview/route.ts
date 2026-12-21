@@ -11,10 +11,9 @@ export async function POST(req: Request) {
   const body = (await req.json().catch(() => null)) as { plan?: string } | null;
   const plan = body?.plan as PlanId | undefined;
   if (!plan || !(plan in PLANS)) return NextResponse.json({ error: "Unknown plan" }, { status: 400 });
-  if (plan === "connects_20") {
-    await sql("update sessions set connects = connects + 20 where id = $1", [session.id]);
-  } else if (plan === "connects_50") {
-    await sql("update sessions set connects = connects + 50 where id = $1", [session.id]);
+  if (plan === "connects_20" || plan === "connects_50") {
+    const add = plan === "connects_20" ? 20 : 50;
+    await sql("update sessions set connects = least(connects + $2, 60) where id = $1", [session.id, add]);
   } else {
     await sql("update sessions set plan = $1, audience = $2 where id = $3", [plan, PLANS[plan].audience, session.id]);
   }

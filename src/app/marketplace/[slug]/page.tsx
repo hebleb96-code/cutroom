@@ -4,6 +4,7 @@ import { SupplierActions } from "@/components/SupplierActions";
 import { getSupplier } from "@/lib/catalog";
 import { placeLine, specialtyLine, standingLine } from "@/lib/copy";
 import { editorialForListing, swatchesForSupplier } from "@/lib/media";
+import { httpUrl, jsonForScript } from "@/lib/public-json";
 import { ROLES } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -16,17 +17,18 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
   const shots = swatchesForSupplier(supplier.slug);
   const cover = shots[0] ?? editorialForListing(supplier.role, supplier.categories);
   const place = placeLine(supplier);
+  const site = httpUrl(supplier.website);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: supplier.name,
-    url: supplier.website ?? undefined,
+    url: site ?? undefined,
     address: place ?? undefined,
     description: specialtyLine(supplier),
   };
   return (
     <main className="wrap page">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonForScript(jsonLd) }} />
       <p><Link className="text-link" href="/marketplace">Back to the directory</Link></p>
       <div className="supplier-hero">
         <div className="media tall"><img src={cover} alt="" /></div>
@@ -42,7 +44,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
             <div><span className="quiet">Terms</span><span>{supplier.terms}</span></div>
             <div><span className="quiet">Specialties</span><span>{supplier.specialties.join(", ") || "See the note above"}</span></div>
           </div>
-          {supplier.website ? <p style={{ marginTop: 16 }}><a className="text-link" href={supplier.website} target="_blank" rel="noopener noreferrer">Visit the house site</a></p> : <p className="muted">No website was published with this listing.</p>}
+          {site ? <p style={{ marginTop: 16 }}><a className="text-link" href={site} target="_blank" rel="noopener noreferrer">Visit the house site</a></p> : <p className="muted">No website was published with this listing.</p>}
           {supplier.phone ? <p>Phone {supplier.phone}</p> : null}
         </div>
       </div>

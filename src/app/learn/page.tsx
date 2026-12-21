@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { sql } from "@/lib/db";
 import { EDITORIAL, STAGE_PHOTOS, swatchForFabric } from "@/lib/media";
+import { httpUrl, jsonForScript } from "@/lib/public-json";
 import { ensureSeeded } from "@/lib/seed";
 import { ROLES, STAGES } from "@/lib/types";
 
@@ -41,7 +42,7 @@ export default async function LearnPage() {
         </div>
       </section>
       <div className="wrap page">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonForScript({
           "@context": "https://schema.org",
           "@type": "HowTo",
           name: "Garment manufacturing from concept to shipment",
@@ -86,7 +87,7 @@ export default async function LearnPage() {
           {fabrics.map((f) => {
             const src = swatchForFabric(f.id);
             return (
-              <a key={f.id} className="swatch-card" href={f.url} target="_blank" rel="noopener noreferrer">
+              <a key={f.id} className="swatch-card" href={httpUrl(f.url) ?? undefined} target="_blank" rel="noopener noreferrer">
                 <img src={src ?? EDITORIAL.bolts} alt="" loading="lazy" />
                 <h3>{f.name}</h3>
                 <p className="spec small">{f.fiber_hint}</p>

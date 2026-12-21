@@ -22,7 +22,11 @@ export async function POST(req: Request) {
   const body = (await req.json().catch(() => null)) as { jobId?: string } | null;
   if (!body?.jobId) return NextResponse.json({ error: "Missing job" }, { status: 400 });
   const jobs = await sql<{ moq: string; budget: string }>("select moq, budget from jobs where id = $1", [body.jobId]);
-  const proposals = await sql<Proposal>("select * from proposals where job_id = $1", [body.jobId]);
+  const proposals = await sql<Proposal>(
+    `select id, supplier_name, unit_price, moq, sample_lead_days, bulk_lead_days, pitch
+     from proposals where job_id = $1`,
+    [body.jobId],
+  );
   const flags: string[] = [];
   const targetMoq = money(jobs[0]?.moq ?? "");
   const prices = proposals.map((p) => money(p.unit_price)).filter((n): n is number => n !== null);
