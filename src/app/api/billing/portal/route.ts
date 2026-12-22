@@ -1,13 +1,14 @@
 import { NextResponse } from "next/server";
 import { getStripe, stripeConfigured } from "../../../../lib/stripe";
 import { requireSession } from "../../../../lib/session";
-import { sql } from "../../../../lib/db";
 
 export async function POST(req: Request) {
   const session = await requireSession();
   if (!stripeConfigured()) {
-    await sql("update sessions set plan = 'free' where id = $1", [session.id]);
-    return NextResponse.json({ message: "Preview Mode: subscription cancelled on this session. Plan is Free.", url: "/pricing" });
+    return NextResponse.json({
+      message: "The billing portal is unavailable until Stripe is connected. This browser stays on the free plan.",
+      unavailable: true,
+    });
   }
   const stripe = getStripe();
   if (!stripe || !session.stripe_customer_id) {

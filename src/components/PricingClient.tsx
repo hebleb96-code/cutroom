@@ -33,7 +33,7 @@ export function PricingClient({ plan: _plan, connects: _connects }: { preview?: 
       window.location.href = data.url;
       return;
     }
-    setStatus(data.error || "Checkout could not start.");
+    setStatus(data.error || "Checkout is unavailable until Stripe confirms a payment. This browser stays on the free plan.");
   }
 
   async function portal() {

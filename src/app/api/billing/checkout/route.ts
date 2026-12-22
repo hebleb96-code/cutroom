@@ -10,13 +10,23 @@ export async function POST(req: Request) {
   if (!plan || !(plan in PLANS)) return NextResponse.json({ error: "Unknown plan" }, { status: 400 });
 
   if (!stripeConfigured()) {
-    return NextResponse.json({ url: `/pricing/preview?plan=${plan}`, preview: true });
+    return NextResponse.json({
+      error: "Checkout is unavailable until Stripe is connected and a payment is confirmed. This browser stays on the free plan.",
+      unavailable: true,
+      plan: session.plan,
+      connects: session.connects,
+    });
   }
 
   const stripe = getStripe();
   const price = priceIdFor(plan);
   if (!stripe || !price) {
-    return NextResponse.json({ error: "Stripe price ID is not configured for this plan.", url: `/pricing/preview?plan=${plan}`, preview: true });
+    return NextResponse.json({
+      error: "Checkout is unavailable for this plan until its Stripe price is connected and a payment is confirmed. This browser stays on the free plan.",
+      unavailable: true,
+      plan: session.plan,
+      connects: session.connects,
+    });
   }
 
   const origin = new URL(req.url).origin;

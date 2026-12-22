@@ -17,6 +17,7 @@ export default async function PricingPage() {
         </div>
       </section>
       <div className="wrap page">
+        <p className="muted">This browser is on the {session.plan === "free" ? "free plan" : session.plan.replaceAll("_", " ")} with {session.connects} proposal connects. Paid plans and extra connects open only after Stripe confirms a payment.</p>
         <PricingClient plan={session.plan} connects={session.connects} />
       </div>
     </main>
