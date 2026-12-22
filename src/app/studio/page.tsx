@@ -1,0 +1,23 @@
+import { StudioClient } from "@/components/StudioClient";
+import { EDITORIAL } from "@/lib/media";
+
+export const dynamic = "force-dynamic";
+
+export default async function StudioPage({ searchParams }: { searchParams: Promise<{ brief?: string }> }) {
+  const params = await searchParams;
+  return (
+    <main>
+      <section className="page-hero">
+        <img src={EDITORIAL.pattern} alt="Hands drafting a pattern with chalk and a ruler" />
+        <div className="scrim" />
+        <div className="wrap">
+          <h1>The tech pack desk</h1>
+          <p className="lede">A brief becomes a technical flat, a bill of materials, landed cost, and job drafts a factory can quote.</p>
+        </div>
+      </section>
+      <div className="wrap page">
+        <StudioClient initialBrief={params.brief ?? ""} />
+      </div>
+    </main>
+  );
+}
