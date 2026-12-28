@@ -29,13 +29,13 @@ async function seedAll() {
     await sql(
       `insert into suppliers (
         slug, name, role, roles, categories, specialties, location, country, website, phone,
-        moq, lead_time, terms, description, source, source_url, verification, verification_label, cloth_hunt
-      ) values ($1,$2,$3,$4::jsonb,$5::jsonb,$6::jsonb,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19)
+        moq, lead_time, terms, description, source, source_url, verification, verification_label, cloth_hunt, photos
+      ) values ($1,$2,$3,$4::jsonb,$5::jsonb,$6::jsonb,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20::jsonb)
       on conflict (slug) do nothing`,
       [
         s.slug, s.name, s.role, JSON.stringify(s.roles), JSON.stringify(s.categories), JSON.stringify(s.specialties),
         s.location, s.country, s.website, s.phone, s.moq, s.leadTime, s.terms, s.description, s.source, s.sourceUrl,
-        s.verification, s.verificationLabel, s.clothHunt,
+        s.verification, s.verificationLabel, s.clothHunt, JSON.stringify(s.photos ?? []),
       ],
     );
   }
@@ -60,15 +60,20 @@ async function seedAll() {
   await seedMarketplaceActivity();
 }
 
-const FEATURED_SLUGS = new Set(["mood-fabrics", "b-j-fabrics", "fabric-house-nyc", "metro-textiles-nyc", "zarin-fabrics"]);
+const FEATURED_SLUGS = new Set([
+  "mood-fabrics", "b-j-fabrics", "metro-textiles-nyc", "zarin-fabrics", "ny-elegant-fabrics", "elliott-berman-textiles",
+  "fabrics-fabrics", "butterfly-fabrics-nyc", "gray-lines-linen", "beckenstein-men-s-fabrics", "prime-fabrics", "diana-fabrics",
+  "district-leathers", "mendel-goldberg-fabrics", "east-coast-trimming", "ms-schmalberg", "pacific-trimming", "sil-thread",
+  "steinlauf-stoller", "toho-shoji", "tinsel-trading", "zipperstop", "fabric-house-nyc", "spandex-house",
+]);
 
 async function refreshFeaturedSuppliers() {
   for (const s of (seed.suppliers as SeedSupplier[]).filter((row) => FEATURED_SLUGS.has(row.slug))) {
     await sql(
       `insert into suppliers (
         slug, name, role, roles, categories, specialties, location, country, website, phone,
-        moq, lead_time, terms, description, source, source_url, verification, verification_label, cloth_hunt
-      ) values ($1,$2,$3,$4::jsonb,$5::jsonb,$6::jsonb,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19)
+        moq, lead_time, terms, description, source, source_url, verification, verification_label, cloth_hunt, photos
+      ) values ($1,$2,$3,$4::jsonb,$5::jsonb,$6::jsonb,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20::jsonb)
       on conflict (slug) do update set
         name = excluded.name,
         role = excluded.role,
@@ -87,11 +92,12 @@ async function refreshFeaturedSuppliers() {
         source_url = excluded.source_url,
         verification = excluded.verification,
         verification_label = excluded.verification_label,
-        cloth_hunt = excluded.cloth_hunt`,
+        cloth_hunt = excluded.cloth_hunt,
+        photos = excluded.photos`,
       [
         s.slug, s.name, s.role, JSON.stringify(s.roles), JSON.stringify(s.categories), JSON.stringify(s.specialties),
         s.location, s.country, s.website, s.phone, s.moq, s.leadTime, s.terms, s.description, s.source, s.sourceUrl,
-        s.verification, s.verificationLabel, s.clothHunt,
+        s.verification, s.verificationLabel, s.clothHunt, JSON.stringify(s.photos ?? []),
       ],
     );
   }

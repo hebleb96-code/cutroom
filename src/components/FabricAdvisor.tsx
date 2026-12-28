@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useRef, useState } from "react";
+import { PhotoStrip } from "@/components/PhotoStrip";
+import { telHref } from "@/lib/phone";
 import { EDITORIAL } from "@/lib/media";
 
 type Match = {
@@ -31,6 +33,7 @@ type Result = {
   tip: string;
   photo: { colors: string[]; brightness: string } | null;
   matches: Match[];
+  houses?: { slug: string; name: string; location: string | null; phone: string | null; website: string | null; photos: string[] }[];
 };
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
@@ -227,7 +230,8 @@ export function FabricAdvisor() {
                   <h3>{match.fabricName}</h3>
                   <p className="spec small">{match.fiber}{match.price ? ` · ${match.price}` : ""}</p>
                   {match.location ? <p className="small muted">{match.location}</p> : null}
-                  {match.phone ? <p className="small">Phone {match.phone}</p> : null}
+                  {match.phone ? <p className="small"><a className="text-link" href={telHref(match.phone)}>{match.phone}</a></p> : null}
+                  {match.website ? <p className="small"><a className="text-link" href={match.website} target="_blank" rel="noopener noreferrer">{match.website}</a></p> : null}
                   <p className="small">{match.why}</p>
                   <div className="row-actions" style={{ marginTop: 8 }}>
                     {match.supplierSlug ? <Link className="btn ghost" href={`/marketplace/${match.supplierSlug}`}>Open supplier</Link> : null}
@@ -238,6 +242,22 @@ export function FabricAdvisor() {
               </article>
             ))}
           </div>
+          {result.houses?.length ? (
+            <>
+              <h2>NYC suppliers</h2>
+              <div className="listing-grid">
+                {result.houses.map((house) => (
+                  <article className="source-card" key={house.slug}>
+                    <PhotoStrip shots={house.photos} label={`${house.name} examples`} />
+                    <h3><Link href={`/marketplace/${house.slug}`}>{house.name}</Link></h3>
+                    {house.location ? <p className="small muted">{house.location}</p> : null}
+                    {house.phone ? <p className="small"><a className="text-link" href={telHref(house.phone)}>{house.phone}</a></p> : null}
+                    {house.website ? <p className="small"><a className="text-link" href={house.website} target="_blank" rel="noopener noreferrer">{house.website}</a></p> : null}
+                  </article>
+                ))}
+              </div>
+            </>
+          ) : null}
         </section>
       ) : null}
     </div>

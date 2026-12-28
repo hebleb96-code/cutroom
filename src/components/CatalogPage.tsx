@@ -27,7 +27,9 @@ export async function CatalogPage({
     if (current.length < 3) fabricShots.set(fabric.supplier_slug, [...current, swatch]);
   }
   const galleries = Object.fromEntries(suppliers.map((supplier) => {
-    const shots = [...new Set([...swatchesForSupplier(supplier.slug), ...(fabricShots.get(supplier.slug) ?? [])])].slice(0, 3);
+    const shots = supplier.photos?.length
+      ? supplier.photos.slice(0, 3)
+      : [...new Set([...swatchesForSupplier(supplier.slug), ...(fabricShots.get(supplier.slug) ?? [])])].slice(0, 3);
     return [supplier.slug, shots.length ? shots : [editorialForListing(supplier.role, supplier.categories)]];
   }));
   const manufacturers = section === "manufacturers";

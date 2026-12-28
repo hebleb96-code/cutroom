@@ -44,6 +44,16 @@ export type AdvisorResult = {
   tip: string;
   photo: { colors: string[]; brightness: string } | null;
   matches: AdvisorMatch[];
+  houses: AdvisorHouse[];
+};
+
+export type AdvisorHouse = {
+  slug: string;
+  name: string;
+  location: string | null;
+  phone: string | null;
+  website: string | null;
+  photos: string[];
 };
 
 type FabricRow = {
@@ -66,6 +76,7 @@ type SupplierRow = {
   website: string | null;
   role: string;
   description: string;
+  photos: string[] | string | null;
 };
 
 type TrimRow = { id: string; name: string; category: string; url: string; supplier_slug: string | null };
@@ -113,7 +124,7 @@ async function loadCatalog() {
     "select id, name, url, price_snapshot, note, fiber_hint, supplier_slug, supplier_host, archive from fabrics order by name",
   );
   const suppliers = await sql<SupplierRow>(
-    "select slug, name, location, phone, website, role, description from suppliers where role in ('fabric_sources', 'trim_sources', 'fabric_sourcers') order by cloth_hunt desc, name asc",
+    "select slug, name, location, phone, website, role, description, photos from suppliers where role in ('fabric_sources', 'trim_sources', 'fabric_sourcers') order by cloth_hunt desc, name asc",
   );
   const trims = await sql<TrimRow>("select id, name, category, url, supplier_slug from trims order by name");
   return { fabrics, suppliers, trims };
@@ -244,7 +255,32 @@ function matchCatalog(intent: ReturnType<typeof readIntent>, catalog: Awaited<Re
     tip: guide.tip,
     photo: photo ? { colors: photo.colors, brightness: photo.brightness } : null,
     matches,
+    houses: pickHouses(intent, catalog),
   };
+}
+
+function pickHouses(intent: ReturnType<typeof readIntent>, catalog: Awaited<ReturnType<typeof loadCatalog>>): AdvisorHouse[] {
+  const ranked = catalog.suppliers
+    .map((supplier) => {
+      const blob = `${supplier.name} ${supplier.location ?? ""} ${supplier.description}`.toLowerCase();
+      let score = 0;
+      if (intent.nyc && /new york|garment district|nyc/.test(blob)) score += 8;
+      for (const fiber of intent.fibers) if (blob.includes(fiber)) score += 4;
+      if (intent.blob.split(/\s+/).some((word) => word.length > 4 && blob.includes(word))) score += 2;
+      if (supplier.website) score += 1;
+      return { supplier, score };
+    })
+    .filter((row) => row.score > 0)
+    .sort((a, b) => b.score - a.score || a.supplier.name.localeCompare(b.supplier.name))
+    .slice(0, 4);
+  return ranked.map(({ supplier }) => ({
+    slug: supplier.slug,
+    name: supplier.name,
+    location: supplier.location,
+    phone: supplier.phone,
+    website: supplier.website,
+    photos: Array.isArray(supplier.photos) ? supplier.photos : typeof supplier.photos === "string" ? JSON.parse(supplier.photos) as string[] : [],
+  }));
 }
 
 function scoreFabric(fabric: FabricRow, intent: ReturnType<typeof readIntent>, supplier?: SupplierRow) {
@@ -482,5 +518,6 @@ async function askModel(input: {
     tip: (parsed.tip ?? fallback.tip).slice(0, 320),
     photo: fallback.photo,
     matches,
+    houses: fallback.houses,
   };
 }

@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { PhotoStrip } from "@/components/PhotoStrip";
+import { telHref } from "@/lib/phone";
 import { httpUrl } from "@/lib/public-json";
 import { EDITORIAL } from "@/lib/media";
 import {
@@ -49,14 +51,6 @@ function addressOf(supplier: Supplier) {
   return supplier.country && supplier.country !== "Unspecified" && !location.toLowerCase().includes(supplier.country.toLowerCase())
     ? `${location} · ${supplier.country}`
     : location;
-}
-
-function Gallery({ shots }: { shots: string[] }) {
-  return (
-    <div className="fabric-strip">
-      {shots.slice(0, 3).map((src) => <img key={src} src={src} alt="" />)}
-    </div>
-  );
 }
 
 export function MarketplaceClient({
@@ -258,13 +252,13 @@ export function MarketplaceClient({
                   const site = httpUrl(supplier.website);
                   return (
                     <article className="source-card" key={supplier.slug}>
-                      <Gallery shots={galleries[supplier.slug] ?? [EDITORIAL.bolts]} />
+                      <PhotoStrip shots={supplier.photos?.length ? supplier.photos : (galleries[supplier.slug] ?? [EDITORIAL.bolts])} label={`${supplier.name} fabric examples`} />
                       <p className="meta"><i />{supplier.verification === "verified_direct" ? "Verified direct" : "Fabric source"}</p>
                       <h3><Link href={`/marketplace/${supplier.slug}`}>{supplier.name}</Link></h3>
                       <p className="small">{supplier.specialties.join(" · ") || "Specialties on the supplier page"}</p>
                       <p className="small muted">{addressOf(supplier)}</p>
-                      <p className="small">{supplier.phone ? `Phone ${supplier.phone}` : "Phone not published"}</p>
-                      {site ? <a className="text-link" href={site} target="_blank" rel="noopener noreferrer">Website</a> : <p className="small muted">Website not published</p>}
+                      <p className="small">{supplier.phone ? <a className="text-link" href={telHref(supplier.phone)}>{supplier.phone}</a> : "Phone not published"}</p>
+                      {site ? <a className="text-link" href={site} target="_blank" rel="noopener noreferrer">{site}</a> : <p className="small muted">Website not published</p>}
                     </article>
                   );
                 })}

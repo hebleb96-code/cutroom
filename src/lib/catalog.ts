@@ -22,6 +22,7 @@ type SupplierRow = {
   verification: Verification;
   verification_label: string;
   cloth_hunt: boolean;
+  photos: string[] | string | null;
 };
 
 function parseJson<T>(value: T | string, fallback: T): T {
@@ -54,6 +55,7 @@ export function mapSupplier(row: SupplierRow): Supplier {
     verification: row.verification,
     verificationLabel: row.verification_label,
     clothHunt: row.cloth_hunt,
+    photos: parseJson(row.photos ?? [], []),
   };
 }
 
@@ -68,7 +70,7 @@ export async function listSuppliers(filters: {
   await ensureSeeded();
   const rows = await sql<SupplierRow>(
     `select slug, name, role, roles, categories, specialties, location, country, website, phone, moq, lead_time, terms,
-            description, source, source_url, verification, verification_label, cloth_hunt
+            description, source, source_url, verification, verification_label, cloth_hunt, photos
      from suppliers order by cloth_hunt desc, name asc`,
   );
   const q = (filters.q ?? "").trim().toLowerCase();
@@ -97,7 +99,7 @@ export async function getSupplier(slug: string) {
   await ensureSeeded();
   const rows = await sql<SupplierRow>(
     `select slug, name, role, roles, categories, specialties, location, country, website, phone, moq, lead_time, terms,
-            description, source, source_url, verification, verification_label, cloth_hunt
+            description, source, source_url, verification, verification_label, cloth_hunt, photos
      from suppliers where slug = $1`,
     [slug],
   );

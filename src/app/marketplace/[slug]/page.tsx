@@ -4,6 +4,8 @@ import { SupplierActions } from "@/components/SupplierActions";
 import { getSupplier } from "@/lib/catalog";
 import { sql } from "@/lib/db";
 import { specialtyLine, standingLine } from "@/lib/copy";
+import { PhotoStrip } from "@/components/PhotoStrip";
+import { telHref } from "@/lib/phone";
 import { EDITORIAL, editorialForListing, swatchForFabric, swatchesForSupplier } from "@/lib/media";
 import { httpUrl, jsonForScript } from "@/lib/public-json";
 import { ensureSeeded } from "@/lib/seed";
@@ -22,7 +24,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
     ...swatchesForSupplier(supplier.slug),
     ...fabrics.map((fabric) => swatchForFabric(fabric.id)).filter((src): src is string => Boolean(src)),
   ])].slice(0, 3);
-  const gallery = shots.length ? shots : [editorialForListing(supplier.role, supplier.categories)];
+  const gallery = supplier.photos?.length ? supplier.photos.slice(0, 3) : (shots.length ? shots : [editorialForListing(supplier.role, supplier.categories)]);
   const role = ROLES.find((r) => r.id === supplier.role);
   const site = httpUrl(supplier.website);
   const address = supplier.location && !/see website|unspecified|not published/i.test(supplier.location)
@@ -51,7 +53,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
           <div className="spec-list">
             <div><span className="quiet">Role</span><span>{role?.label ?? supplier.role}</span></div>
             <div><span className="quiet">Street address</span><span>{address}</span></div>
-            <div><span className="quiet">Phone</span><span>{supplier.phone ?? "Phone not published"}</span></div>
+            <div><span className="quiet">Phone</span><span>{supplier.phone ? <a className="text-link" href={telHref(supplier.phone)}>{supplier.phone}</a> : "Phone not published"}</span></div>
             <div><span className="quiet">Website</span><span>{site ? <a className="text-link" href={site} target="_blank" rel="noopener noreferrer">{site}</a> : "Website not published"}</span></div>
             <div><span className="quiet">Specialties</span><span>{supplier.specialties.join(", ") || "See the note above"}</span></div>
             <div><span className="quiet">MOQ</span><span className="spec">{supplier.moq}</span></div>
@@ -66,8 +68,8 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
       </div>
       <section style={{ marginTop: 28 }}>
         <h2>{maker ? "Sample and portfolio" : "Fabric photo examples"}</h2>
-        <div className="fabric-strip detail-strip">
-          {gallery.map((src) => <img key={src} src={src} alt="" />)}
+        <div className="detail-strip">
+          <PhotoStrip shots={gallery} label={`${supplier.name} fabric and trim examples`} />
         </div>
         {fabrics.length ? (
           <ul className="cloth-examples">

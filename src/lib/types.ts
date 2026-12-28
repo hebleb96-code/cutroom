@@ -32,6 +32,7 @@ export type Supplier = {
   verification: Verification;
   verificationLabel: string;
   clothHunt: boolean;
+  photos: string[];
 };
 
 export type Fabric = {

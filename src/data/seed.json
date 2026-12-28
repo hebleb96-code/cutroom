@@ -8,7 +8,7 @@
     "clothHuntFabrics": 68,
     "clothHuntTrims": 24,
     "artifactListingsImported": 261,
-    "suppliersTotal": 298
+    "suppliersTotal": 310
   },
   "suppliers": [
     {
@@ -37,7 +37,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "ragfinders",
@@ -65,7 +66,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "fabrics-fabrics",
@@ -78,24 +80,36 @@
         "Fabric"
       ],
       "specialties": [
-        "Designer fashion fabrics, silks, brocades, suitings"
+        "Luxury couture fabrics: laces",
+        "silks",
+        "brocades",
+        "jacquards",
+        "wools",
+        "NYC Fashion District sourced"
       ],
-      "location": "See website",
-      "country": "Unspecified",
-      "website": "https://fabrics-fabrics.com",
-      "phone": null,
-      "moq": "Sold by the yard / ask supplier",
+      "location": "2321 John F Kennedy Blvd, Suite S4, North Bergen, NJ 07047",
+      "country": "United States",
+      "website": "https://fabrics-fabrics.com/",
+      "phone": "(212) 391-7777",
+      "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "Fabrics & Fabrics is a Cloth Hunt verified direct-link supplier. Designer fashion fabrics, silks, brocades, suitings. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://fabrics-fabrics.com",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Luxury couture fabrics: laces, silks, brocades, jacquards, wools; NYC Fashion District sourced. MOVED: official location page lists North Bergen, NJ, visits by appointment only. The guide's 270 W 38th St address is outdated. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-sent; Paula Nadelstern guide",
+      "sourceUrl": "https://fabrics-fabrics.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/2290/3205/files/21713-1.jpg?v=1797902604",
+        "https://cdn.shopify.com/s/files/1/2290/3205/files/21712-1.jpg?v=1797902602",
+        "https://cdn.shopify.com/s/files/1/2290/3205/files/21711-1.jpg?v=1797902601"
+      ]
     },
     {
+      "slug": "b-j-fabrics",
+      "name": "B&J Fabrics",
       "role": "fabric_sources",
       "roles": [
         "fabric_sources"
@@ -103,26 +117,31 @@
       "categories": [
         "Fabric"
       ],
+      "specialties": [
+        "High-end luxury apparel fabrics",
+        "silks",
+        "wools",
+        "linings"
+      ],
+      "location": "525 7th Ave, 2nd Floor, New York, NY 10018",
       "country": "United States",
+      "website": "https://bandjfabrics.com",
+      "phone": "(212) 354-8150",
       "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "High-end luxury apparel fabrics, silks, wools, linings. Site banner: closed for the holidays Dec 24 - Jan 3, reopening Monday Jan 4. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-sent; Paula Nadelstern guide",
+      "sourceUrl": "https://bandjfabrics.com",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
       "image": null,
-      "slug": "b-j-fabrics",
-      "name": "B&J Fabrics",
-      "specialties": [
-        "Fine textiles in the Garment District since 1940",
-        "Silks, cottons, linens, wools, velvet, lace, and Liberty of London"
-      ],
-      "location": "525 7th Ave, 2nd Floor, New York, NY 10018",
-      "website": "https://bandjfabrics.com",
-      "phone": "+1-212-354-8150",
-      "terms": "Free US shipping over $100",
-      "description": "B&J Fabrics has sold fine textiles in New York's Garment District since 1940, at 525 7th Ave, 2nd Floor, corner of 38th. The house carries over 20,000 textiles, including 5,200+ silks such as organza, jacquard, and suitings, 5,300+ cottons such as Japanese cotton, eyelet, shirting, and denim, 1,000+ linens, plus wools, tweeds, velvet, lace, brocade, Liberty of London, interfacings, and linings. Free US shipping over $100. Phone +1-212-354-8150. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://bandjfabrics.com"
+      "photos": [
+        "https://bandjfabrics.com/sites/default/files/232/Heavy%20Silk%20and%20Wool%20in%20Light%20Nude_img_5266.jpg",
+        "https://bandjfabrics.com/sites/default/files/405/silk_jersey_in_apricot_img_1335ls.jpg",
+        "https://bandjfabrics.com/sites/default/files/1483/img_4614ls_0.jpg"
+      ]
     },
     {
       "slug": "britex-fabrics",
@@ -150,7 +169,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "marcy-tilton",
@@ -178,7 +198,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "prime-fabrics",
@@ -191,22 +212,30 @@
         "Fabric"
       ],
       "specialties": [
-        "Italian and designer fashion fabrics"
+        "Couture Italian fabrics and rare designer deadstock: tweeds",
+        "wool suiting",
+        "silk prints",
+        "jacquards"
       ],
-      "location": "See website",
-      "country": "Unspecified",
-      "website": "https://primefabrics.com",
-      "phone": null,
-      "moq": "Sold by the yard / ask supplier",
+      "location": "212 W 35th St, New York, NY 10001",
+      "country": "United States",
+      "website": "https://www.primefabrics.com/",
+      "phone": "(212) 465-0780",
+      "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "Prime Fabrics is a Cloth Hunt verified direct-link supplier. Italian and designer fashion fabrics. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://primefabrics.com",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Couture Italian fabrics and rare designer deadstock: tweeds, wool suiting, silk prints, jacquards. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "findfabricstores.com NYC directory",
+      "sourceUrl": "https://www.primefabrics.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0630/0460/6691/files/IMG_8807_67078ef9-4529-4321-8013-57f27bcc00d0.jpg?v=1798059006",
+        "https://cdn.shopify.com/s/files/1/0630/0460/6691/files/IMG_8642copy.jpg?v=1798058248",
+        "https://cdn.shopify.com/s/files/1/0630/0460/6691/files/IMG_8682-2-2.jpg?v=1798056021"
+      ]
     },
     {
       "slug": "ny-designer-fabrics",
@@ -234,7 +263,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "stone-mountain-fabric",
@@ -262,7 +292,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "promenade-fine-fabrics",
@@ -290,39 +321,12 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
-      "role": "fabric_sources",
-      "roles": [
-        "fabric_sources"
-      ],
-      "categories": [
-        "Fabric",
-        "Trims"
-      ],
-      "country": "United States",
-      "moq": "Sold by the yard",
-      "leadTime": "Check current stock and ship time on the supplier site",
-      "verification": "verified_direct",
-      "verificationLabel": "Verified Direct",
-      "clothHunt": true,
-      "image": null,
       "slug": "mood-fabrics",
       "name": "Mood Fabrics",
-      "specialties": [
-        "Fashion fabrics, designer deadstock, and MoodEarth sustainable fabrics",
-        "Trims, buttons, notions, and swatches"
-      ],
-      "location": "NYC Garment District, NY",
-      "website": "https://www.moodfabrics.com/",
-      "phone": "+1-855-630-6663",
-      "terms": "Confirm current terms on the supplier site",
-      "description": "Mood Fabrics is the flagship NYC and online fabric store in the Garment District. It offers fashion fabrics, designer deadstock, MoodEarth sustainable fabrics, trims, buttons, notions, and swatches. Contact: info@moodfabrics.com, +1-855-630-6663. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://www.moodfabrics.com/"
-    },
-    {
       "role": "fabric_sources",
       "roles": [
         "fabric_sources"
@@ -330,26 +334,71 @@
       "categories": [
         "Fabric"
       ],
+      "specialties": [
+        "Large designer",
+        "apparel and home-decor fabric store",
+        "designer end-cuts",
+        "silks",
+        "brocades",
+        "cottons"
+      ],
+      "location": "225 W 37th St, 3rd Floor, New York, NY 10018",
       "country": "United States",
+      "website": "https://www.moodfabrics.com/",
+      "phone": "(212) 730-5003",
       "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Large designer, apparel and home-decor fabric store; designer end-cuts, silks, brocades, cottons. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-sent; Paula Nadelstern guide",
+      "sourceUrl": "https://www.moodfabrics.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
       "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0920/6153/2233/files/483045.jpg?v=1797531849",
+        "https://cdn.shopify.com/s/files/1/0920/6153/2233/files/331487.jpg?v=1753987155",
+        "https://cdn.shopify.com/s/files/1/0920/6153/2233/files/443377.jpg?v=1771008533"
+      ]
+    },
+    {
       "slug": "metro-textiles-nyc",
       "name": "Metro Textiles NYC",
-      "specialties": [
-        "Designer deadstock and retail or wholesale fabrics",
-        "Cotton, linen, silk, Italian knits, fusible interlinings, and leather"
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
       ],
-      "location": "265 W 37th St Rm 908, New York, NY 10018",
+      "categories": [
+        "Fabric"
+      ],
+      "specialties": [
+        "Italian boucle",
+        "linens",
+        "coatings",
+        "suitings",
+        "silks",
+        "knits"
+      ],
+      "location": "265 W 37th St, Rm 908, New York, NY 10018",
+      "country": "United States",
       "website": "https://metrotextilesnyc.com/",
       "phone": "(212) 209-0004",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
       "terms": "Confirm current terms on the supplier site",
-      "description": "Metro Textiles NYC sells affordable Garment District designer deadstock and retail and wholesale fabrics, including cotton, linen, silk, Italian knits, fusible interlinings, and leather, with weekly new arrivals. 265 W 37th St Rm 908, New York, NY 10018. Phone (212) 209-0004. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://metrotextilesnyc.com/"
+      "description": "Italian boucle, linens, coatings, suitings, silks, knits; bargain wall. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-sent",
+      "sourceUrl": "https://metrotextilesnyc.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": true,
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0655/8803/5840/files/6F0FFD09-6B6F-45F9-96D7-F71133D6ECF1.jpg?v=1755104194",
+        "https://cdn.shopify.com/s/files/1/0655/8803/5840/files/5E8CC67A-D4CA-49EF-A384-5BAA87842FA2.jpg?v=1697216046",
+        "https://metrotextilesnyc.com/cdn/shop/collections/IMG-6762.jpg?v=1787853790&width=1500"
+      ]
     },
     {
       "slug": "loom-stars",
@@ -377,7 +426,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "blue-moon-fabrics",
@@ -405,7 +455,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "cali-fabrics",
@@ -433,7 +484,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "gorgeous-fabrics",
@@ -461,7 +513,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "fashion-fabrics-club",
@@ -489,7 +542,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "pacific-trimming",
@@ -502,22 +556,30 @@
         "Trims"
       ],
       "specialties": [
-        "Trims, buttons, cord, lace, and notions"
+        "Buttons",
+        "zippers",
+        "drawcord",
+        "lace and trims"
       ],
-      "location": "New York, NY",
+      "location": "220 W 38th St, New York, NY 10018",
       "country": "United States",
-      "website": "https://pacifictrimming.com",
-      "phone": null,
+      "website": "https://pacifictrimming.com/",
+      "phone": "(212) 279-9310",
       "moq": "Ask supplier",
       "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "Pacific Trimming is a Cloth Hunt verified direct-link supplier. Trims, buttons, cord, lace, and notions. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://pacifictrimming.com",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Buttons, zippers, drawcord, lace and trims. Now at 220 W 38th St; the guide listed 218 W 38th St. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide (Three Hour Guide)",
+      "sourceUrl": "https://pacifictrimming.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0509/7871/7846/files/C232-copper-geometric-shank-button-20mm-metal.jpg?v=1797025383",
+        "https://cdn.shopify.com/s/files/1/0509/7871/7846/files/C151-black-white-leaf-shank-button-23mm-plastic.jpg?v=1797025378",
+        "https://cdn.shopify.com/s/files/1/0509/7871/7846/files/C231-smoky-horn-swirl-4-hole-button-25mm-plastic.jpg?v=1797025382"
+      ]
     },
     {
       "slug": "wawak",
@@ -545,11 +607,12 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "zipperstop",
-      "name": "ZipperStop",
+      "name": "Zipper Stop",
       "role": "trim_sources",
       "roles": [
         "trim_sources"
@@ -558,22 +621,28 @@
         "Trims"
       ],
       "specialties": [
-        "Zippers and closures"
+        "Official YKK distributor: zippers in every size and color",
+        "grosgrain ribbon"
       ],
-      "location": "See website",
-      "country": "Unspecified",
-      "website": "https://zipperstop.com",
-      "phone": null,
+      "location": "22-19 41st Ave, Floor 3, Suite 301, Long Island City, NY 11101",
+      "country": "United States",
+      "website": "https://www.zipperstop.com/",
+      "phone": "(212) 226-3964",
       "moq": "Ask supplier",
       "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "ZipperStop is a Cloth Hunt verified direct-link supplier. Zippers and closures. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://zipperstop.com",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Official YKK distributor: zippers in every size and color, grosgrain ribbon. Now in Long Island City, Queens; the guide listed 27 Allen St, Manhattan. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide",
+      "sourceUrl": "https://www.zipperstop.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0860/3228/5994/files/YKK___5__2_Way___4ba21d3ce27f3_90500bf8-9fe8-4593-9abb-fa056f55942f.jpg?v=1714269856",
+        "https://cdn.shopify.com/s/files/1/0860/3228/5994/files/mixedykk3visclsd.jpg?v=1792689693",
+        "https://cdn.shopify.com/s/files/1/0860/3228/5994/files/mixed5inykk5visclsd.jpg?v=1792507063"
+      ]
     },
     {
       "slug": "m-j-trimming",
@@ -601,7 +670,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "dill-buttons",
@@ -629,7 +699,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "nona-source",
@@ -657,7 +728,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "tessuti",
@@ -685,7 +757,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "the-fabric-store",
@@ -713,7 +786,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "bennytex",
@@ -741,7 +815,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "fabric-house",
@@ -769,7 +844,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "elliott-berman-textiles",
@@ -782,22 +858,28 @@
         "Fabric"
       ],
       "specialties": [
-        "Textiles"
+        "High-end and sustainable fashion fabrics from Italy and France",
+        "designer fabrics by the yard"
       ],
-      "location": "See website",
-      "country": "Unspecified",
-      "website": "https://elliottbermantextiles.com",
-      "phone": null,
-      "moq": "Sold by the yard / ask supplier",
+      "location": "237 W 37th St, 7th Floor, New York, NY 10018",
+      "country": "United States",
+      "website": "https://www.elliottbermantextiles.com/",
+      "phone": "(212) 764-0180",
+      "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "Elliott Berman Textiles is a Cloth Hunt verified direct-link supplier. Textiles. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://elliottbermantextiles.com",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "High-end and sustainable fashion fabrics from Italy and France; designer fabrics by the yard. Toll-free 1-800-609-6072 also listed. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-sent",
+      "sourceUrl": "https://www.elliottbermantextiles.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0253/5846/7118/files/IMG_5580.jpg?v=1797613730",
+        "https://cdn.shopify.com/s/files/1/0253/5846/7118/files/28526COTTONSILKLAWN-ITALY2.jpg?v=1795530501",
+        "https://cdn.shopify.com/s/files/1/0253/5846/7118/files/27870A-FINETEXTURESILKVISCOSE-ITALY3.heic?v=1795530616&format=jpg"
+      ]
     },
     {
       "slug": "linton-tweeds",
@@ -825,7 +907,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "denver-fabrics",
@@ -853,7 +936,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "g-street-fabrics",
@@ -881,7 +965,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "fabric-wholesale-direct",
@@ -909,7 +994,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "fabworks",
@@ -937,7 +1023,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "dutch-label-shop",
@@ -965,7 +1052,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "noissue",
@@ -993,7 +1081,8 @@
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "photos": []
     },
     {
       "slug": "9mode",
@@ -1022,7 +1111,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "a-k-designs",
@@ -1051,7 +1141,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "adarsh-knitwear",
@@ -1081,7 +1172,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "ael-apparel",
@@ -1111,7 +1203,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "ajmal-hosiery",
@@ -1141,7 +1234,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "al-awwal-international",
@@ -1170,7 +1264,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "al-barkat-knitting",
@@ -1200,7 +1295,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "al-badar-impex",
@@ -1229,7 +1325,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "allcity-label-tag",
@@ -1258,7 +1355,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "amazing-industries",
@@ -1287,7 +1385,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "ambro-manufacturing",
@@ -1319,7 +1418,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "american-apparel",
@@ -1349,7 +1449,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "american-threads",
@@ -1379,7 +1480,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "amtex",
@@ -1409,7 +1511,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "apac-inti-corpora",
@@ -1441,7 +1544,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "apparel-branders",
@@ -1471,7 +1575,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "apparel-factory",
@@ -1500,7 +1605,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "apparel-production-inc",
@@ -1529,7 +1635,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "apparelkit",
@@ -1564,7 +1671,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "argus-apparel",
@@ -1594,7 +1702,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "argyle-haus-of-apparel",
@@ -1627,7 +1736,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "arka",
@@ -1656,7 +1766,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "arnolds-fabrics-n-trim",
@@ -1688,7 +1799,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "asahi-kasei-bemberg",
@@ -1720,7 +1832,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "asian-sourcing",
@@ -1755,7 +1868,8 @@
       "verificationLabel": "Public Registry",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "full"
+      "artifactKind": "full",
+      "photos": []
     },
     {
       "slug": "aura-bespoke",
@@ -1784,7 +1898,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "auxiliare-international",
@@ -1815,7 +1930,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "avery",
@@ -1844,7 +1960,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bally-ribbon-mills",
@@ -1875,7 +1992,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bayside-apparel",
@@ -1904,7 +2022,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bci-corporation",
@@ -1935,11 +2054,12 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "beckenstein-men-s-fabrics",
-      "name": "Beckenstein Men's Fabrics",
+      "name": "Beckenstein Men's Fabrics (Fabric Czar)",
       "role": "fabric_sources",
       "roles": [
         "fabric_sources"
@@ -1948,23 +2068,30 @@
         "Fabric"
       ],
       "specialties": [
-        "Fabric"
+        "Men's wool suiting",
+        "shirting",
+        "linens",
+        "Fabric Czar menswear fabrics and Beckenstein Bespoke tailoring"
       ],
-      "location": "257 W 39th St, Manhattan",
-      "country": "Unspecified",
-      "website": null,
-      "phone": null,
-      "moq": "Not published in source listing",
-      "leadTime": "Confirm with supplier",
-      "terms": "Confirm with supplier",
-      "description": "Beckenstein Men's Fabrics appears in the public sourcing registry for Fabric in 257 W 39th St, Manhattan. The source artifact gated minimums, terms, and website. Treat this as an unverified public-registry lead and confirm details independently before ordering.",
-      "source": "Public registry name, location, and category from the sourcing directory artifact. Contact details were not included in the export.",
-      "sourceUrl": null,
-      "verification": "unverified",
-      "verificationLabel": "Public Registry \u00b7 Unverified",
+      "location": "257 W 39th Street, New York, NY 10018",
+      "country": "United States",
+      "website": "https://www.fabricczar.com/",
+      "phone": "(212) 475-6666",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Men's wool suiting, shirting, linens; Fabric Czar menswear fabrics and Beckenstein Bespoke tailoring. Fabric Czar office line 800-221-2727; 212-475-6666 is the Beckenstein Bespoke line on the contact page. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide",
+      "sourceUrl": "https://www.fabricczar.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "photos": [
+        "https://www.fabricczar.com/wp-content/uploads/2016/05/fabric-czar-slide2.jpg",
+        "https://www.fabricczar.com/wp-content/uploads/2016/05/fabric-czar-slide4.jpg",
+        "https://www.fabricczar.com/wp-content/uploads/2016/05/fabric-czar-slide6.jpg"
+      ]
     },
     {
       "slug": "ben-textiles",
@@ -1993,7 +2120,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "berenstein-textiles",
@@ -2022,7 +2150,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "better-packaging",
@@ -2051,7 +2180,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "beximco-fashions",
@@ -2080,7 +2210,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bhn-international-textile",
@@ -2109,7 +2240,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "billoomi-fashion",
@@ -2150,7 +2282,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bina-busana-internusa",
@@ -2179,7 +2312,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "blackbird-fabrics",
@@ -2208,7 +2342,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "boathouse-sports",
@@ -2237,7 +2372,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bomme-studio",
@@ -2269,7 +2405,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bortan-fabrics",
@@ -2305,7 +2442,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "brandix-apparel",
@@ -2334,7 +2472,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "brooklyn-garment-factory",
@@ -2363,7 +2502,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "brooklyn-manufacturing",
@@ -2392,7 +2532,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "bundle-co",
@@ -2421,7 +2562,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "button-trim-expo",
@@ -2454,7 +2596,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "buttonology",
@@ -2485,7 +2628,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "cabot-hosiery-mills",
@@ -2514,7 +2658,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "carina-new-york",
@@ -2543,7 +2688,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "carlo-valli-tessitura",
@@ -2572,7 +2718,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "carolina-cotton-works",
@@ -2601,7 +2748,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "checker-distributors",
@@ -2632,7 +2780,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "chicago-apparel",
@@ -2661,7 +2810,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "clothier-design-source",
@@ -2701,7 +2851,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "coats",
@@ -2732,7 +2883,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "colombo-s-p-a",
@@ -2761,7 +2913,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "color-3-embroidery",
@@ -2791,7 +2944,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "contrado",
@@ -2823,7 +2977,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "cord-apparel",
@@ -2852,7 +3007,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "core-fabric-store",
@@ -2886,7 +3042,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "create-a-marker",
@@ -2915,7 +3072,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "crescent-down-works",
@@ -2944,7 +3102,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "crystal-martin-garments",
@@ -2973,7 +3132,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "cyh-buttons",
@@ -3002,7 +3162,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "dallas-apparel-contractors",
@@ -3031,7 +3192,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "daude-fabrication",
@@ -3060,7 +3222,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "davina-buttons-accessories",
@@ -3091,7 +3254,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "dehen-1920",
@@ -3120,7 +3284,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "design-squad",
@@ -3154,7 +3319,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "detroit-sewn",
@@ -3183,7 +3349,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "discount-fabrics",
@@ -3212,7 +3379,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "divisoria-market",
@@ -3244,7 +3412,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "dolphin-manufacturing",
@@ -3273,7 +3442,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "dongdaemun-fabric-market",
@@ -3302,7 +3472,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "dongguan-d-g-industrial",
@@ -3333,7 +3504,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "dynamic-sourcing-inc",
@@ -3365,7 +3537,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "dynasty-apparel-corporation",
@@ -3394,7 +3567,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "e-buttons",
@@ -3425,7 +3599,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "e-e-schenck",
@@ -3456,7 +3631,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "eagle-fabrics",
@@ -3488,7 +3664,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "eam-maliban-textiles",
@@ -3517,7 +3694,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ecoenclose",
@@ -3546,7 +3724,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "eight-stars-group",
@@ -3578,7 +3757,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "eight-stars-group-2",
@@ -3612,7 +3792,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "essentials-made",
@@ -3641,7 +3822,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "evolution-knitwear",
@@ -3671,7 +3853,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "expert-apparel-manufacturing",
@@ -3700,7 +3883,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fabcycle",
@@ -3732,7 +3916,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fabric-merchants",
@@ -3761,7 +3946,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fabric-selection-inc",
@@ -3790,7 +3976,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fabrika",
@@ -3819,7 +4006,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fabscrap",
@@ -3848,7 +4036,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fashionworks-london",
@@ -3877,7 +4066,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fashque",
@@ -3906,7 +4096,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "faye-sample",
@@ -3935,7 +4126,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ferrara-manufacturing",
@@ -3964,7 +4156,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "forever-garment-industries",
@@ -3993,7 +4186,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "fratelli-bertotto",
@@ -4022,7 +4216,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "full-speed-100",
@@ -4054,7 +4249,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "golden-bear-sportswear",
@@ -4083,7 +4279,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "golden-sewing-and-cutting",
@@ -4114,7 +4311,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "guangzhou-china-fabrics-accessories-center",
@@ -4152,7 +4350,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "haerae",
@@ -4184,7 +4383,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "hardwick-clothes",
@@ -4213,7 +4413,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "hart-schaffner-marx",
@@ -4242,7 +4443,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "harvest-label-company",
@@ -4271,7 +4473,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "hayleys-fabric",
@@ -4300,7 +4503,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "hi-tech-printing-labeling",
@@ -4329,7 +4533,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "hirdaramani",
@@ -4358,7 +4563,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "idea-moda",
@@ -4387,7 +4593,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ideal-fastener",
@@ -4416,7 +4623,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "indie-source",
@@ -4445,7 +4653,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "i-l-tekstil",
@@ -4474,7 +4683,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "j-j",
@@ -4503,7 +4713,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "jersey-fashion",
@@ -4535,7 +4746,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "jmd-international",
@@ -4574,7 +4786,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "joseph-abboud-manufacturing",
@@ -4603,7 +4816,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "k-m-knitwear",
@@ -4633,7 +4847,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "k-v-knits",
@@ -4663,7 +4878,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kaboo-effigi",
@@ -4692,7 +4908,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kagan-trim-center",
@@ -4727,7 +4944,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "karsu-tekstil",
@@ -4756,7 +4974,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kbm-fabrics",
@@ -4785,7 +5004,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kentwool",
@@ -4818,7 +5038,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "keqiao-china-textile-city",
@@ -4847,7 +5068,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ki-lung-street-button-street",
@@ -4880,7 +5102,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kim-ny-corp",
@@ -4909,7 +5132,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kipa-denim",
@@ -4939,7 +5163,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kirari",
@@ -4968,7 +5193,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "knit-fabrics-usa",
@@ -4998,7 +5224,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "knit-gallery-india",
@@ -5028,7 +5255,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kotonteks",
@@ -5057,7 +5285,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kunsan",
@@ -5086,7 +5315,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kuroki",
@@ -5115,7 +5345,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "kuwamura",
@@ -5144,7 +5375,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "lab55",
@@ -5178,7 +5410,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "labdip-inc",
@@ -5207,7 +5440,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "label-mart",
@@ -5236,7 +5470,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "label-productions-inc",
@@ -5268,7 +5503,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "lagofra",
@@ -5297,7 +5533,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "lanificio-cangioli",
@@ -5326,7 +5563,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "lefty-production-co",
@@ -5358,7 +5596,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "lenzip",
@@ -5387,7 +5626,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "libolon",
@@ -5416,7 +5656,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "limitless-mfg",
@@ -5448,7 +5689,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "los-angeles-apparel",
@@ -5477,7 +5719,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "m-d-r-fusing-interlining",
@@ -5506,7 +5749,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "mactan-apparels",
@@ -5535,7 +5779,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "maillot-baltex-body-i-d",
@@ -5564,7 +5809,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "manteco",
@@ -5593,7 +5839,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "manufacture-new-york",
@@ -5622,7 +5869,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "mas-holdings",
@@ -5651,7 +5899,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "maylin-sewing-company",
@@ -5680,7 +5929,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "measure-a-fabric-parlor",
@@ -5709,7 +5959,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "mei-tat-hong",
@@ -5740,7 +5991,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "michael-levine",
@@ -5772,7 +6024,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "mms-clothing",
@@ -5801,7 +6054,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "mood-fabrics-miami",
@@ -5835,7 +6089,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "morgan-chaney",
@@ -5867,7 +6122,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "nester-hosiery",
@@ -5896,7 +6152,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "new-york-custom-labels",
@@ -5925,7 +6182,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "new-york-embroidery-studio",
@@ -5958,7 +6216,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "newport-cut-sew",
@@ -5987,7 +6246,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "next-level-apparel",
@@ -6016,7 +6276,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ningbo-mh-industry",
@@ -6051,7 +6312,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ningbo-roff-industry",
@@ -6088,7 +6350,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ningbo-xindew-textile",
@@ -6125,7 +6388,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "omega-line",
@@ -6154,7 +6418,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "onpoint-manufacturing",
@@ -6183,7 +6448,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "oomph-manufacturing",
@@ -6212,7 +6478,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "oriental-button-fashion-accessories",
@@ -6241,7 +6508,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "p-k-accessories-fastners",
@@ -6272,7 +6540,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "pacific-coast-bach-label-co",
@@ -6301,7 +6570,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "packhelp",
@@ -6330,7 +6600,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "packlane",
@@ -6359,7 +6630,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "packwire",
@@ -6388,7 +6660,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "paiho",
@@ -6417,7 +6690,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "paragon-uniforms",
@@ -6447,7 +6721,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "pedrosa-rodrigues",
@@ -6476,7 +6751,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "pinkfudge",
@@ -6505,7 +6781,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "portland-garment-factory",
@@ -6534,7 +6811,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "preet-buttons-fasteners",
@@ -6567,7 +6845,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "prgmea",
@@ -6596,7 +6875,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "prime-button",
@@ -6627,7 +6907,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "printforbrands",
@@ -6656,7 +6937,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "prym",
@@ -6687,7 +6969,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "pt-argo-pantes",
@@ -6716,7 +6999,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "pt-leuwijaya-utama-textile",
@@ -6745,7 +7029,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "queen-of-raw",
@@ -6774,7 +7059,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "radyan-fabrics",
@@ -6805,7 +7091,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "raleigh-denim-workshop",
@@ -6835,7 +7122,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ramblers-way",
@@ -6864,7 +7152,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "re-source-usa",
@@ -6893,7 +7182,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "rex-fabrics",
@@ -6929,7 +7219,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "riri",
@@ -6958,7 +7249,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "riverside-fabrics",
@@ -6987,7 +7279,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "royal-apparel",
@@ -7016,7 +7309,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "s-s-activewear",
@@ -7046,7 +7340,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "sal-beressi-fabrics",
@@ -7075,7 +7370,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "sbs-zipper",
@@ -7104,7 +7400,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "sew-in-la",
@@ -7136,7 +7433,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "sewby",
@@ -7165,7 +7463,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "shakthi-knitting",
@@ -7198,7 +7497,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "sham-shui-po-fabric-market",
@@ -7227,7 +7527,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "shankar-enterprises",
@@ -7256,7 +7557,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "shenzhen-jiuzhou-weili-garment-accessories",
@@ -7287,7 +7589,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "shirt-city-commercial",
@@ -7316,7 +7619,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "silkship-screen-printing",
@@ -7347,7 +7651,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "simply-knitting-mills",
@@ -7377,7 +7682,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "singtex",
@@ -7406,7 +7712,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "smart-shirts-lanka",
@@ -7435,7 +7742,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "socal-garment-works",
@@ -7467,7 +7775,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "spandex-house",
@@ -7480,23 +7789,23 @@
         "Fabric"
       ],
       "specialties": [
-        "Fabric"
+        "Stretch fabrics and spandex"
       ],
-      "location": "263 W 38th St, 3rd floor, Manhattan",
-      "country": "Unspecified",
-      "website": null,
-      "phone": null,
-      "moq": "Not published in source listing",
-      "leadTime": "Confirm with supplier",
-      "terms": "Confirm with supplier",
-      "description": "Spandex House appears in the public sourcing registry for Fabric in 263 W 38th St, 3rd floor, Manhattan. The source artifact gated minimums, terms, and website. Treat this as an unverified public-registry lead and confirm details independently before ordering.",
-      "source": "Public registry name, location, and category from the sourcing directory artifact. Contact details were not included in the export.",
-      "sourceUrl": null,
-      "verification": "unverified",
-      "verificationLabel": "Public Registry \u00b7 Unverified",
+      "location": "263 W 38th St, New York, NY 10018",
+      "country": "United States",
+      "website": "https://www.spandexhouse.com/",
+      "phone": "(212) 354-6711",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Stretch fabrics and spandex. Active per directory and its About page. Site returned a bot-check redirect, so product photos could not be collected. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Directory listing and About page; site photos could not be collected",
+      "sourceUrl": "https://www.spandexhouse.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "photos": []
     },
     {
       "slug": "spoonflower",
@@ -7528,7 +7837,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "standard-clothing-industries",
@@ -7557,7 +7867,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "stellar-fashion-consulting",
@@ -7594,7 +7905,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "sticker-mule",
@@ -7626,7 +7938,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "stonemountain-daughters-fabric",
@@ -7655,7 +7968,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "stretch-products-inc",
@@ -7684,7 +7998,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "superlabelstore",
@@ -7713,7 +8028,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "surratt-hosiery-mill",
@@ -7742,7 +8058,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "swatchon",
@@ -7771,7 +8088,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "swim-usa-manufacturing",
@@ -7800,7 +8118,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "t-t-buttons-buckles",
@@ -7831,7 +8150,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "t-t-p-garment",
@@ -7860,7 +8180,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "tack-apparel",
@@ -7889,7 +8210,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "tailored-industry",
@@ -7919,7 +8241,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "talon-international",
@@ -7950,7 +8273,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "tauseef-enterprises-garment-division",
@@ -7982,7 +8306,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "taytay-garment-industry",
@@ -8014,7 +8339,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "teetex-apparel",
@@ -8043,7 +8369,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "thai-son-s-p-sewing-factory",
@@ -8072,7 +8399,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "the-evans-group-teg",
@@ -8106,7 +8434,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "the-factory-212",
@@ -8135,7 +8464,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "the-full-package",
@@ -8164,7 +8494,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "the-gild",
@@ -8193,7 +8524,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "the-massing-group",
@@ -8222,7 +8554,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "tilda-sews",
@@ -8251,7 +8584,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "tiny-fish-printing",
@@ -8280,7 +8614,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "trim-2000-plus",
@@ -8313,7 +8648,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ts-designs",
@@ -8342,7 +8678,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ucan-zippers",
@@ -8371,7 +8708,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "universal-overall",
@@ -8400,7 +8738,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "usa-sportswear",
@@ -8429,7 +8768,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "vishant-traders",
@@ -8462,7 +8802,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "vistaprint",
@@ -8494,7 +8835,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "vogue-fabrics",
@@ -8526,7 +8868,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "wazoodle",
@@ -8555,7 +8898,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "wing-fung-industrial-hong-kong",
@@ -8588,7 +8932,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "wunderlabel",
@@ -8617,7 +8962,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "wyse-industrial-shenzhen",
@@ -8646,7 +8992,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "yardblox",
@@ -8678,7 +9025,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "yf-group-mfg",
@@ -8715,7 +9063,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "ykk-corporation-of-america",
@@ -8748,7 +9097,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "your-label",
@@ -8780,7 +9130,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "zega-apparel",
@@ -8815,7 +9166,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "zhongda-fabric-market",
@@ -8849,7 +9201,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "zip-button-channel",
@@ -8882,7 +9235,8 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
       "slug": "zip-up-trim",
@@ -8917,9 +9271,12 @@
       "verificationLabel": "Public Registry \u00b7 Unverified",
       "clothHunt": false,
       "image": null,
-      "artifactKind": "locked"
+      "artifactKind": "locked",
+      "photos": []
     },
     {
+      "slug": "fabric-house-nyc",
+      "name": "Fabric House NYC",
       "role": "fabric_sources",
       "roles": [
         "fabric_sources"
@@ -8927,56 +9284,497 @@
       "categories": [
         "Fabric"
       ],
+      "specialties": [
+        "Online wholesale and retail NYC fabric store"
+      ],
+      "location": "257 W 39th St, #4, New York, NY 10018",
       "country": "United States",
+      "website": "https://fabrichousenyc.com/",
+      "phone": "(212) 944-7016",
       "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Online wholesale and retail NYC fabric store. Store is active. The website is an under-construction splash page with no product photos. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Directory listing; site had no fetchable photos",
+      "sourceUrl": "https://fabrichousenyc.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
       "image": null,
-      "slug": "fabric-house-nyc",
-      "name": "Fabric House NYC",
-      "specialties": [
-        "Online wholesale and retail fabric",
-        "NYC Garment District"
-      ],
-      "location": "NYC Garment District, NY",
-      "website": "https://fabrichousenyc.com",
-      "phone": null,
-      "terms": "Confirm current terms on the supplier site",
-      "description": "Fabric House NYC is an online wholesale and retail fabric store in the NYC Garment District. Online Fabric Store | Buy Wholesale & Save. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Supplier site",
-      "sourceUrl": "https://fabrichousenyc.com"
+      "photos": []
     },
     {
+      "slug": "zarin-fabrics",
+      "name": "Zarin Fabrics",
       "role": "fabric_sources",
       "roles": [
         "fabric_sources"
       ],
       "categories": [
-        "Fabric",
-        "Trims"
+        "Fabric"
       ],
+      "specialties": [
+        "Designer upholstery and drapery fabrics",
+        "linen",
+        "chenille. Lower East Side",
+        "not the Garment District"
+      ],
+      "location": "72 Allen Street, New York, NY 10002",
       "country": "United States",
+      "website": "https://www.zarinfabrics.com/",
+      "phone": "(212) 925-6112",
       "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Designer upholstery and drapery fabrics, linen, chenille. Lower East Side, not the Garment District. Address from zarinfabrics.com directions page. Phone from business directories (New York Lists, ZoomInfo); not printed on the site pages checked. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-sent",
+      "sourceUrl": "https://www.zarinfabrics.com/",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
       "image": null,
-      "slug": "zarin-fabrics",
-      "name": "Zarin Fabrics",
-      "specialties": [
-        "Designer upholstery and drapery fabrics",
-        "Velvet, chenille, linen, statement prints, and decorative trims"
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/1016/6289/files/3D4581A6-74D9-447F-83C1-35CDC2E6351B.jpg?v=1729189625",
+        "https://cdn.shopify.com/s/files/1/1016/6289/files/camera-B5DA8C98-F239-4995-AEDD-1EE3088CF813.jpg?v=1798055157",
+        "https://cdn.shopify.com/s/files/1/1016/6289/files/IMG_0685.heic?v=1797542133&format=jpg"
+      ]
+    },
+    {
+      "slug": "ny-elegant-fabrics",
+      "name": "NY Elegant Fabrics",
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
       ],
-      "location": "New York, NY",
-      "website": "https://www.zarinfabrics.com/",
-      "phone": null,
-      "terms": "Fabric swatches starting at $1.50",
-      "description": "Zarin Fabrics has been a New York destination for designer upholstery fabrics, drapery fabrics, velvet, chenille, linen, statement prints, and decorative trims for over 80 years. Fabric swatches start at $1.50. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Supplier site",
-      "sourceUrl": "https://www.zarinfabrics.com/"
+      "categories": [
+        "Fabric"
+      ],
+      "specialties": [
+        "Silks",
+        "woolens",
+        "cottons",
+        "designer fabrics",
+        "laces",
+        "imports"
+      ],
+      "location": "242 W 36th St, 2nd Floor, New York, NY 10018",
+      "country": "United States",
+      "website": "https://newyorkelegantfabrics.com/",
+      "phone": "(212) 302-4980",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Silks, woolens, cottons, designer fabrics, laces, imports, faux fur. Store site phone is (212) 302-4980; the 2015 guide listed (212) 302-4984. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-confirmed URL; Paula Nadelstern guide",
+      "sourceUrl": "https://newyorkelegantfabrics.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://newyorkelegantfabrics.com/wp-content/uploads/2024/05/IMG_3727-scaled.jpg",
+        "https://newyorkelegantfabrics.com/wp-content/uploads/2024/05/IMG_3712-scaled.jpg",
+        "https://newyorkelegantfabrics.com/wp-content/uploads/2024/05/IMG_3708-scaled.jpg"
+      ]
+    },
+    {
+      "slug": "butterfly-fabrics-nyc",
+      "name": "Butterfly Fabrics NYC",
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
+      ],
+      "categories": [
+        "Fabric"
+      ],
+      "specialties": [
+        "Silk organza",
+        "dupioni",
+        "silk jacquard",
+        "chiffon embroidery",
+        "metallic silks"
+      ],
+      "location": "70 Broadway, Unit G, Hicksville, NY 11801",
+      "country": "United States",
+      "website": "https://butterflyfabricsnyc.com/",
+      "phone": "(212) 768-3940",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Silk organza, dupioni, silk jacquard, chiffon embroidery, metallic silks. MOVED: the store's own contact page lists Hicksville, Long Island, not the guide's 237 W 35th St. Text/WhatsApp (516) 316-2300. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "User-confirmed URL; Paula Nadelstern guide",
+      "sourceUrl": "https://butterflyfabricsnyc.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0192/7577/6100/files/E94733A8-5F21-41AE-9A9A-431B76EBF0CB.jpg?v=1779475525",
+        "https://cdn.shopify.com/s/files/1/0192/7577/6100/files/430021BE-17F8-4973-95AB-63A1CE906930.jpg?v=1779738866",
+        "https://cdn.shopify.com/s/files/1/0192/7577/6100/files/3C1519C2-A616-4E85-8F82-4338021A503A.jpg?v=1779738482"
+      ]
+    },
+    {
+      "slug": "gray-lines-linen",
+      "name": "Gray Lines Linen",
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
+      ],
+      "categories": [
+        "Fabric"
+      ],
+      "specialties": [
+        "Linen specialist: handkerchief linen",
+        "patterned and striped linen",
+        "decorator-weight linen"
+      ],
+      "location": "247 W 37th Street, New York, NY 10018",
+      "country": "United States",
+      "website": "https://graylinelinen.com/",
+      "phone": "(212) 391-4130",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Linen specialist: handkerchief linen, patterned and striped linen, decorator-weight linen. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide (listed as Grayline Fabrics)",
+      "sourceUrl": "https://graylinelinen.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://graylinelinen.com/wp-content/uploads/2026/03/linen-fabrics.webp",
+        "https://graylinelinen.com/wp-content/uploads/2026/03/cotton-linen-blend-fabrics.webp",
+        "https://graylinelinen.com/wp-content/uploads/2022/09/BR_33_Pumpkin-600x600.jpg"
+      ]
+    },
+    {
+      "slug": "diana-fabrics",
+      "name": "Top Notch Textiles / Diana Fabrics",
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
+      ],
+      "categories": [
+        "Fabric"
+      ],
+      "specialties": [
+        "Lace",
+        "beaded lace",
+        "silk and bridal/formal fabrics"
+      ],
+      "location": "263 W 38th St, Storefront #1, New York, NY 10018",
+      "country": "United States",
+      "website": "https://diananycfabrics.com/",
+      "phone": "(212) 382-1300",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Lace, beaded lace, silk and bridal/formal fabrics. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "findfabricstores.com NYC directory",
+      "sourceUrl": "https://diananycfabrics.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/2461/0901/files/7C3AF55F-070B-47A7-95A8-50971EFE8F8C.png?v=1798044061",
+        "https://cdn.shopify.com/s/files/1/2461/0901/files/PHOTO-2026-12-17-16-30-06.jpg?v=1797613387",
+        "https://cdn.shopify.com/s/files/1/2461/0901/files/5BA79E1E-796E-4DFC-A296-9E3AF405BE7B.png?v=1796330013"
+      ]
+    },
+    {
+      "slug": "district-leathers",
+      "name": "District Leathers",
+      "role": "trim_sources",
+      "roles": [
+        "trim_sources"
+      ],
+      "categories": [
+        "Trims"
+      ],
+      "specialties": [
+        "Leather skins: lamb",
+        "calf",
+        "hair-on calf",
+        "embossed and laser-etched leathers"
+      ],
+      "location": "263 W 38th St, 8th Floor, New York, NY 10018",
+      "country": "United States",
+      "website": "https://www.districtleathers.com/",
+      "phone": "(212) 228-9589",
+      "moq": "Ask supplier",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Leather skins: lamb, calf, hair-on calf, embossed and laser-etched leathers. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "findfabricstores.com NYC directory",
+      "sourceUrl": "https://www.districtleathers.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/1345/2763/files/IMG_0498.jpg?v=1797885545",
+        "https://cdn.shopify.com/s/files/1/1345/2763/files/IMG_0479_77f559e2-982b-4b88-a1fb-565a48170932.jpg?v=1797452650",
+        "https://cdn.shopify.com/s/files/1/1345/2763/files/IMG_0434.jpg?v=1797346865"
+      ]
+    },
+    {
+      "slug": "mendel-goldberg-fabrics",
+      "name": "Mendel Goldberg Fabrics",
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
+      ],
+      "categories": [
+        "Fabric"
+      ],
+      "specialties": [
+        "Couture laces",
+        "guipure",
+        "embroidered tulle",
+        "velvets",
+        "woolens",
+        "end cuts"
+      ],
+      "location": "72 Hester Street, New York, NY 10002",
+      "country": "United States",
+      "website": "https://www.mendelgoldbergfabrics.com/",
+      "phone": "(212) 925-9110",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Couture laces, guipure, embroidered tulle, velvets, woolens, end cuts, buttons and trims. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "findfabricstores.com NYC directory",
+      "sourceUrl": "https://www.mendelgoldbergfabrics.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://images.squarespace-cdn.com/content/v1/53c00c92e4b0a131cc9b44ce/e2ee6b22-21c7-44cc-930c-e18bc28a7331/Screenshot+2024-09-19+at+2.40.19%E2%80%AFPM.png",
+        "https://images.squarespace-cdn.com/content/v1/53c00c92e4b0a131cc9b44ce/64db648d-8841-48c8-8441-f399efdd3e9b/Screenshot+2024-09-19+at+2.56.11%E2%80%AFPM.png",
+        "https://images.squarespace-cdn.com/content/v1/53c00c92e4b0a131cc9b44ce/32d26d54-e5df-4b8b-8293-efc654375cad/Screenshot+2024-09-19+at+1.43.20%E2%80%AFPM.png"
+      ]
+    },
+    {
+      "slug": "east-coast-trimming",
+      "name": "East Coast Trimming",
+      "role": "trim_sources",
+      "roles": [
+        "trim_sources"
+      ],
+      "categories": [
+        "Trims"
+      ],
+      "specialties": [
+        "Passementerie",
+        "ribbons",
+        "vintage ribbon and trim (home of Hyman Hendler Ribbon)"
+      ],
+      "location": "142 W 38th Street, New York, NY 10018",
+      "country": "United States",
+      "website": "https://eastcoasttrimming.com/",
+      "phone": "(212) 221-0050",
+      "moq": "Ask supplier",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Passementerie, ribbons, vintage ribbon and trim (home of Hyman Hendler Ribbon). Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide",
+      "sourceUrl": "https://eastcoasttrimming.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/0024/4147/8209/products/29403684_172752130045683_5008426759037648896_n.jpg?v=1533521590",
+        "https://cdn.shopify.com/s/files/1/0024/4147/8209/products/471e94_374e2395d25d4a16ae35f4de6f8bbfbe_mv2_d_1819_1269_s_2.jpg?v=1524363046",
+        "https://cdn.shopify.com/s/files/1/0024/4147/8209/products/Screen_Shot_2018-09-03_at_6.58.34_PM.png?v=1536015865"
+      ]
+    },
+    {
+      "slug": "ms-schmalberg",
+      "name": "M&S Schmalberg Custom Fabric Flowers",
+      "role": "trim_sources",
+      "roles": [
+        "trim_sources"
+      ],
+      "categories": [
+        "Trims"
+      ],
+      "specialties": [
+        "Handmade silk fabric flowers",
+        "petals and leaves",
+        "custom work",
+        "factory tours"
+      ],
+      "location": "242 W 36th St, 7th Floor, New York, NY 10018",
+      "country": "United States",
+      "website": "https://customfabricflowers.com/",
+      "phone": "(212) 244-2090",
+      "moq": "Ask supplier",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Handmade silk fabric flowers, petals and leaves; custom work; factory tours. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide",
+      "sourceUrl": "https://customfabricflowers.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://customfabricflowers.com/wp-content/uploads/2025/04/A709-peach-color-silk-peonies-1.jpg",
+        "https://customfabricflowers.com/wp-content/uploads/2025/04/W605-white-hydrangeas-wedding-hair-pin-1.jpg",
+        "https://customfabricflowers.com/wp-content/uploads/2025/04/W610-ivory-silk-magnolia-flower-1.jpg"
+      ]
+    },
+    {
+      "slug": "sil-thread",
+      "name": "SIL Thread Inc.",
+      "role": "trim_sources",
+      "roles": [
+        "trim_sources"
+      ],
+      "categories": [
+        "Trims"
+      ],
+      "specialties": [
+        "Thread",
+        "YKK zippers cut to order",
+        "elastic and sewing notions"
+      ],
+      "location": "257 W 38th Street, New York, NY 10018",
+      "country": "United States",
+      "website": "https://silthreadinc.com/",
+      "phone": "(212) 997-8949",
+      "moq": "Ask supplier",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Thread, YKK zippers cut to order, elastic and sewing notions. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide (Three Hour Guide)",
+      "sourceUrl": "https://silthreadinc.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/2697/0358/products/MARA-30.jpg?v=1541717126",
+        "https://cdn.shopify.com/s/files/1/2697/0358/products/SILK-THREAD.jpg?v=1541716542",
+        "https://cdn.shopify.com/s/files/1/2697/0358/products/P29.jpg?v=1540298895"
+      ]
+    },
+    {
+      "slug": "steinlauf-stoller",
+      "name": "Steinlauf & Stoller",
+      "role": "trim_sources",
+      "roles": [
+        "trim_sources"
+      ],
+      "categories": [
+        "Trims"
+      ],
+      "specialties": [
+        "Notions distributor: thread",
+        "zippers",
+        "buttons",
+        "elastic",
+        "interfacing",
+        "ribbons"
+      ],
+      "location": "221 W 37th St, New York, NY 10018",
+      "country": "United States",
+      "website": "https://www.steinlaufandstoller.com/",
+      "phone": "(212) 869-0321",
+      "moq": "Ask supplier",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Notions distributor: thread, zippers, buttons, elastic, interfacing, ribbons, braids, cording, tools. Now at 221 W 37th St; the guide listed 239 W 39th St. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide",
+      "sourceUrl": "https://www.steinlaufandstoller.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://www.steinlaufandstoller.com/assets/img/original/C-Brd--de26c18c5a.jpg",
+        "https://www.steinlaufandstoller.com/assets/img/original/jacket_cords--3ecc7b0fad.jpg",
+        "https://www.steinlaufandstoller.com/assets/img/original/DVC00011--4ddc350d4e.jpg"
+      ]
+    },
+    {
+      "slug": "toho-shoji",
+      "name": "Toho Shoji (NY) Inc.",
+      "role": "trim_sources",
+      "roles": [
+        "trim_sources"
+      ],
+      "categories": [
+        "Trims"
+      ],
+      "specialties": [
+        "Beads",
+        "findings",
+        "pearls",
+        "leather cord",
+        "Austrian crystal"
+      ],
+      "location": "4 Bryant Park, New York, NY 10018",
+      "country": "United States",
+      "website": "https://nytoho.com/",
+      "phone": "(212) 868-7465",
+      "moq": "Ask supplier",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Beads, findings, pearls, leather cord, Austrian crystal. Now at 4 Bryant Park (6th Ave between 40th and 41st); the guide listed 990 Sixth Ave. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide",
+      "sourceUrl": "https://nytoho.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://nytoho.com/wp-content/uploads/2021/07/Leahter-code.jpg",
+        "https://nytoho.com/wp-content/uploads/2021/07/PEARL-EDITED-1200X600.jpg",
+        "https://nytoho.com/wp-content/uploads/2023/12/AUSTRIAN-CRYSTAL.jpg"
+      ]
+    },
+    {
+      "slug": "tinsel-trading",
+      "name": "Tinsel Trading Company",
+      "role": "trim_sources",
+      "roles": [
+        "trim_sources"
+      ],
+      "categories": [
+        "Trims"
+      ],
+      "specialties": [
+        "Vintage and antique trims",
+        "buttons",
+        "ribbons",
+        "metallic trim",
+        "fabric flowers"
+      ],
+      "location": "828 Lexington Ave, New York, NY 10065",
+      "country": "United States",
+      "website": "https://tinseltrading.com/",
+      "phone": "(212) 730-1030",
+      "moq": "Ask supplier",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Vintage and antique trims, buttons, ribbons, metallic trim, fabric flowers. Upper East Side. Address and phone from directories; store site pages checked did not print them. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Paula Nadelstern guide",
+      "sourceUrl": "https://tinseltrading.com/",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": false,
+      "image": null,
+      "photos": [
+        "https://cdn.shopify.com/s/files/1/2134/5199/files/20261223_140637.jpg?v=1798074027",
+        "https://cdn.shopify.com/s/files/1/2134/5199/files/20261223_140336.jpg?v=1798073707",
+        "https://cdn.shopify.com/s/files/1/2134/5199/files/20261223_142325.jpg?v=1798073285"
+      ]
     }
   ],
   "fabrics": [
