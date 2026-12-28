@@ -38,6 +38,7 @@ export default async function LearnPage() {
         <div className="scrim" />
         <div className="wrap">
           <h1>How a garment gets made</h1>
+          <p className="lede">Orders can use 0% commission direct pay, or optional milestone protection when you want it.</p>
           <p className="lede">Deliverables, files, costs, and the role to hire at each stage.</p>
         </div>
       </section>

@@ -13,7 +13,7 @@ export default async function PricingPage() {
         <div className="scrim" />
         <div className="wrap">
           <h1>Plans you can cancel</h1>
-          <p className="lede">Start free. Upgrade when you need exports, project rooms, or unlimited proposals. Cancel from the billing portal in one step.</p>
+          <p className="lede">0% commission direct pay, or optional milestone protection when you want it. Start free. Upgrade when you need exports, project rooms, or unlimited proposals.</p>
         </div>
       </section>
       <div className="wrap page">

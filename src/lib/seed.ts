@@ -189,8 +189,8 @@ async function seedMarketplaceActivity() {
       ],
     );
     const miles = [
-      [1, "Tech pack and BOM approved", 80000, "released"],
-      [2, "Fabric swatches and lab dips approved", 45000, "released"],
+      [1, "Tech pack and BOM approved", 80000, "held"],
+      [2, "Fabric swatches and lab dips approved", 45000, "held"],
       [3, "Proto and fit sample approved", 120000, "held"],
       [4, "PP golden sample approved", 90000, "held"],
       [5, "AQL 2.5 QC report passed", 60000, "held"],
@@ -212,6 +212,7 @@ async function seedMarketplaceActivity() {
       );
     }
   }
+  await sql("update milestones set escrow_status = 'held', released_at = null where project_id = 'ht-001' and escrow_status in ('released', 'funded', 'paid')");
 }
 
 function checklistFor(stage: number) {

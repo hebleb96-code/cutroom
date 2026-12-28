@@ -2,6 +2,29 @@ import { NextResponse } from "next/server";
 import { sql } from "@/lib/db";
 import { PLANS, getStripe, type PlanId } from "@/lib/stripe";
 
+async function applyEscrowCheckout(obj: {
+  id?: string;
+  payment_status?: string | null;
+  metadata?: { kind?: string; session_id?: string; order_id?: string; milestone_id?: string } | null;
+}) {
+  if (obj.payment_status !== "paid" || !obj.id || obj.metadata?.kind !== "escrow") return false;
+  const sessionId = obj.metadata.session_id;
+  const orderId = obj.metadata.order_id;
+  const milestoneId = obj.metadata.milestone_id;
+  if (!sessionId || !orderId || !milestoneId) return true;
+  const recorded = await sql<{ id: string }>(
+    "insert into stripe_checkouts (id, session_id, plan) values ($1, $2, $3) on conflict (id) do nothing returning id",
+    [obj.id, sessionId, "escrow"],
+  );
+  if (!recorded.length) return true;
+  await sql(
+    `update order_milestones set status = 'funded', funded_at = now(), stripe_checkout_id = $1
+     where id = $2 and order_id = $3 and status <> 'funded' and status <> 'paid'`,
+    [obj.id, milestoneId, orderId],
+  );
+  return true;
+}
+
 async function applyPaidCheckout(obj: {
   id?: string;
   payment_status?: string | null;
@@ -53,7 +76,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Invalid signature" }, { status: 400 });
   }
   if (event.type === "checkout.session.completed" || event.type === "checkout.session.async_payment_succeeded") {
-    await applyPaidCheckout(event.data.object);
+    const escrow = await applyEscrowCheckout(event.data.object);
+    if (!escrow) await applyPaidCheckout(event.data.object);
   }
   return NextResponse.json({ received: true });
 }

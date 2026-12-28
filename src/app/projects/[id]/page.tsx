@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { OrderList } from "@/components/OrderList";
 import { ProjectRoom } from "@/components/ProjectRoom";
 import { ProposalCompare } from "@/components/ProposalCompare";
 import { sql } from "@/lib/db";
@@ -45,6 +46,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
         ))}
       </div>
       {id === "ht-001" ? <ProposalCompare jobId="job-ht-bulk" title={project.title} /> : null}
+      <OrderList />
       <ProjectRoom canEdit={ownProject} projectId={id} milestones={milestones.map((m) => {
         const note = noteById.get(m.id);
         const checklist = note?.checklist ?? m.checklist;

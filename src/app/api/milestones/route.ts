@@ -61,7 +61,7 @@ export async function POST(req: Request) {
   if (body.action === "approve" && checklist.some((entry) => !entry.done)) {
     return NextResponse.json({ error: "Complete the checklist before releasing this milestone." }, { status: 400 });
   }
-  const status = body.action === "approve" ? "released" : "held";
+  const status = body.action === "approve" ? "approved" : "held";
   if (!owner) {
     await sql(
       `insert into milestone_notes (session_id, milestone_id, checklist, escrow_status)
