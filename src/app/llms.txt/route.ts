@@ -38,6 +38,7 @@ CutRoom is a garment manufacturing marketplace and production workspace. Brands 
 - /jobs
 - /projects
 - /learn
+- /claim
 - /pricing
 - /llms.txt
 - /sitemap.xml

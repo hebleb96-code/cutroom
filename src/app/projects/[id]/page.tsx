@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { ProjectRoom } from "@/components/ProjectRoom";
+import { ProposalCompare } from "@/components/ProposalCompare";
 import { sql } from "@/lib/db";
 import { ensureSeeded } from "@/lib/seed";
 import { requireSession } from "@/lib/session";
@@ -43,6 +44,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
           <span key={stage.n} className={stage.n === currentStage ? "on" : ""}>{stage.name}</span>
         ))}
       </div>
+      {id === "ht-001" ? <ProposalCompare jobId="job-ht-bulk" title={project.title} /> : null}
       <ProjectRoom canEdit={ownProject} projectId={id} milestones={milestones.map((m) => {
         const note = noteById.get(m.id);
         const checklist = note?.checklist ?? m.checklist;

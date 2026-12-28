@@ -87,6 +87,11 @@ export default async function HomePage() {
               <h3>Cost Estimator</h3>
               <p>Benchmark development, landed unit cost, and a production run.</p>
             </Link>
+            <Link className="entry-card" href="/claim">
+              <img src={EDITORIAL.sewing} alt="" />
+              <h3>List / Claim Your Factory</h3>
+              <p>Founding Partner: 90 days free, then Supply Pro or Verified Factory.</p>
+            </Link>
             <Link className="entry-card" href="/jobs">
               <img src={EDITORIAL.pattern} alt="" />
               <h3>Post a project</h3>

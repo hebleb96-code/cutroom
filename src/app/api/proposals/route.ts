@@ -3,12 +3,15 @@ import { sql } from "@/lib/db";
 import { paidSupply, requireSession } from "@/lib/session";
 
 export async function GET(req: Request) {
-  await requireSession();
   const jobId = new URL(req.url).searchParams.get("jobId") ?? "";
+  const session = await requireSession();
   const proposals = await sql(
-    `select id, supplier_name, unit_price, project_quote, sample_lead_days, bulk_lead_days, moq, pitch
-     from proposals where job_id = $1 order by created_at asc`,
-    [jobId],
+    `select p.id, p.supplier_name, p.unit_price, p.project_quote, p.sample_lead_days, p.bulk_lead_days, p.moq, p.pitch,
+            p.sample_cost, p.capabilities, d.state as decision
+     from proposals p
+     left join proposal_decisions d on d.proposal_id = p.id and d.session_id = $2
+     where p.job_id = $1 order by p.created_at asc`,
+    [jobId, session.id],
   );
   return NextResponse.json({ proposals });
 }

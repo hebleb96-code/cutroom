@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { PillSelect } from "@/components/PillSelect";
+import { ProposalCompare } from "@/components/ProposalCompare";
 import { ROLES, type RoleId } from "@/lib/types";
 
 type Job = {
@@ -20,6 +21,7 @@ export function JobsClient({ jobs, prefill }: { jobs: Job[]; prefill?: { title?:
   const [proposals, setProposals] = useState<Proposal[]>([]);
   const [flags, setFlags] = useState<string[]>([]);
   const [status, setStatus] = useState("");
+  const [quoteTick, setQuoteTick] = useState(0);
 
   const visible = useMemo(() => jobs.filter((j) => role === "all" || j.role_needed === role), [jobs, role]);
 
@@ -91,7 +93,10 @@ export function JobsClient({ jobs, prefill }: { jobs: Job[]; prefill?: { title?:
             const payload = Object.fromEntries(formData.entries());
             const res = await fetch("/api/proposals", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...payload, jobId: selected }) });
             setStatus(res.ok ? "Proposal submitted." : "Could not submit proposal.");
-            if (res.ok) loadProposals(selected);
+            if (res.ok) {
+              loadProposals(selected);
+              setQuoteTick((value) => value + 1);
+            }
           }}>
             <div className="field"><label>Studio or factory name</label><input name="supplierName" required /></div>
             <div className="field"><label>Unit quote</label><input name="unitPrice" /></div>
@@ -104,20 +109,7 @@ export function JobsClient({ jobs, prefill }: { jobs: Job[]; prefill?: { title?:
           </form>
           <button className="btn ghost" type="button" onClick={compare} style={{ marginTop: 12 }}>Compare bids</button>
           {flags.length ? <ul>{flags.map((flag) => <li key={flag}>{flag}</li>)}</ul> : null}
-          <table className="table">
-            <thead><tr><th>Supplier</th><th>Unit</th><th>MOQ</th><th>Sample / bulk days</th><th>Pitch</th></tr></thead>
-            <tbody>
-              {proposals.map((p) => (
-                <tr key={p.id}>
-                  <td>{p.supplier_name}</td>
-                  <td className="mono">{p.unit_price}</td>
-                  <td>{p.moq}</td>
-                  <td className="mono">{p.sample_lead_days} / {p.bulk_lead_days}</td>
-                  <td>{p.pitch}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <ProposalCompare key={quoteTick} jobId={selected} title={selectedJob?.title ?? "this job"} />
         </section>
       ) : null}
     </div>

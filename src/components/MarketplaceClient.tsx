@@ -368,6 +368,7 @@ export function MarketplaceClient({
         <button className={`pill ${view === "tiles" ? "on" : ""}`} type="button" onClick={() => setView("tiles")}>Tiles</button>
         <button className={`pill ${view === "table" ? "on" : ""}`} type="button" onClick={() => setView("table")}>Table</button>
         <button className={`pill ${savedOnly ? "on" : ""}`} type="button" onClick={() => setSavedOnly((value) => !value)}>Saved</button>
+        {tab === "fabrics" || tab === "manufacturers" ? <Link className="btn" href="/claim">List / Claim Your Factory</Link> : null}
       </div>
 
       {tab === "manufacturers" ? (

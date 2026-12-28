@@ -147,6 +147,27 @@ async function seedMarketplaceActivity() {
     }
   }
 
+  await sql("update proposals set sample_cost = $1, capabilities = $2 where id = 'prop-1' and sample_cost is null", ["$180", "Coverstitch, flatlock"]);
+  await sql("update proposals set sample_cost = $1, capabilities = $2 where id = 'prop-2' and sample_cost is null", ["$140", "Basic CMT, substitute cloth"]);
+  await sql("update proposals set sample_cost = $1, capabilities = $2 where id = 'prop-3' and sample_cost is null", ["$210", "Coverstitch, TOP sample"]);
+  await sql(
+    `insert into jobs (id, title, stage, role_needed, garment_category, budget, moq, description, milestones, tech_pack, status, is_sample)
+     values ('job-ht-bulk','CMT run: HT-001 signature hoodie','Bulk','cmt','Hoodie','Estimated budget attached','300 units','450gsm garment-dyed boxy hoodie, 300 units. Sample quotes only until a factory bids.','PP, TOP, bulk','Sample brief','open', true)
+     on conflict (id) do nothing`,
+  );
+  const hoodieQuotes = [
+    ["prop-ht-1", "job-ht-bulk", "Sample hoodie line A", "$18.40", "$5,520", 12, 35, "150", "Garment dye and coverstitch on site.", "$260", "Garment dye, coverstitch, rib"],
+    ["prop-ht-2", "job-ht-bulk", "Sample hoodie line B", "$16.10", "$4,830", 18, 42, "300", "Price assumes brand-supplied 450gsm fleece.", "$220", "Cut and sew, no dye house"],
+    ["prop-ht-3", "job-ht-bulk", "Sample hoodie line C", "$21.00", "$6,300", 9, 28, "100", "Includes PP and a fit sample before bulk.", "$310", "Pattern check, PP, AQL"],
+  ];
+  for (const quote of hoodieQuotes) {
+    await sql(
+      `insert into proposals (id, job_id, supplier_name, unit_price, project_quote, sample_lead_days, bulk_lead_days, moq, pitch, sample_cost, capabilities)
+       values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) on conflict (id) do nothing`,
+      quote,
+    );
+  }
+
   const projects = await sql<{ n: string }>("select count(*)::text as n from projects");
   if (Number(projects[0]?.n ?? 0) === 0) {
     await sql(

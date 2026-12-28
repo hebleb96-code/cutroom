@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { CommandPalette } from "@/components/CommandPalette";
 
 const links = [
   ["/", "Home"],
@@ -30,12 +31,13 @@ export function SiteHeader() {
           </svg>
           CUTROOM
         </Link>
+        <CommandPalette />
         <button className="btn ghost menu-btn" type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)}>Menu</button>
         <nav className={`nav ${open ? "open" : ""}`}>
           {links.map(([href, label]) => (
             <Link key={href} href={href} aria-current={path === href ? "page" : undefined} onClick={() => setOpen(false)}>{label}</Link>
           ))}
-          <Link href="/list" onClick={() => setOpen(false)}>List your studio</Link>
+          <Link href="/claim" onClick={() => setOpen(false)}>List / Claim Your Factory</Link>
         </nav>
       </div>
     </header>

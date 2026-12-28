@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { sql } from "@/lib/db";
 import { requireSession } from "@/lib/session";
+import { ensureSeeded } from "@/lib/seed";
 import { ROLES } from "@/lib/types";
 
 function slugify(name: string) {
@@ -16,6 +17,16 @@ function safeHttps(url: string) {
   } catch {
     return null;
   }
+}
+
+export async function GET(req: Request) {
+  await ensureSeeded();
+  const q = (new URL(req.url).searchParams.get("q") ?? "").trim().toLowerCase();
+  const rows = await sql<{ slug: string; name: string; role: string; location: string }>(
+    "select slug, name, role, location from suppliers order by name asc",
+  );
+  const matches = rows.filter((row) => !q || `${row.name} ${row.location} ${row.role}`.toLowerCase().includes(q)).slice(0, 8);
+  return NextResponse.json({ suppliers: matches });
 }
 
 export async function POST(req: Request) {
