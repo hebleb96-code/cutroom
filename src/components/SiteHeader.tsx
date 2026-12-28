@@ -6,10 +6,11 @@ import { useState } from "react";
 
 const links = [
   ["/", "Home"],
-  ["/studio", "Studio"],
+  ["/fabrics", "Fabrics"],
+  ["/manufacturers", "Manufacturers"],
   ["/advisor", "Advisor"],
-  ["/marketplace", "Marketplace"],
-  ["/jobs", "Jobs"],
+  ["/studio", "Studio"],
+  ["/jobs", "Post a project"],
   ["/projects", "Projects"],
   ["/learn", "Learn"],
   ["/pricing", "Pricing"],

@@ -55,6 +55,34 @@ export default async function HomePage() {
 
       <section className="band">
         <div className="wrap">
+          <h2>Publish a brief, then compare the rooms that can make it</h2>
+          <ol className="workflow">
+            <li><span className="spec">1</span> Publish your project brief</li>
+            <li><span className="spec">2</span> Compare quotes</li>
+            <li><span className="spec">3</span> Connect with verified partners</li>
+          </ol>
+          <div className="entry-cards">
+            <Link className="entry-card" href="/fabrics">
+              <img src={EDITORIAL.bolts} alt="" />
+              <h3>Fabrics</h3>
+              <p>Mills, trim houses, and cloth, with fiber, price, and place filters.</p>
+            </Link>
+            <Link className="entry-card" href="/manufacturers">
+              <img src={EDITORIAL.sewing} alt="" />
+              <h3>Manufacturers</h3>
+              <p>Pattern rooms, sample rooms, cut-and-sew, and full-package factories.</p>
+            </Link>
+            <Link className="entry-card" href="/advisor">
+              <img src={EDITORIAL.sample} alt="" />
+              <h3>Fabric advisor</h3>
+              <p>Describe the garment or add a photo, then match catalog cloth.</p>
+            </Link>
+            <Link className="entry-card" href="/jobs">
+              <img src={EDITORIAL.pattern} alt="" />
+              <h3>Post a project</h3>
+              <p>Publish the brief, then invite a manufacturer to quote.</p>
+            </Link>
+          </div>
           <JobTicket />
         </div>
       </section>

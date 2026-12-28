@@ -1,0 +1,216 @@
+import type { RoleId, Supplier } from "./types";
+
+export const FABRIC_ROLES: RoleId[] = ["fabric_sources", "fabric_sourcers", "trim_sources"];
+export const MANUFACTURER_ROLES: RoleId[] = ["designers", "pattern_makers", "graders", "sample_makers", "fpp", "cmt", "finishing"];
+
+export const FIBERS = [
+  ["silk", "Silk"],
+  ["cotton", "Cotton"],
+  ["linen", "Linen"],
+  ["wool", "Wool"],
+  ["denim", "Denim"],
+  ["knit", "Knit / Jersey"],
+  ["velvet", "Velvet"],
+  ["lace", "Lace / Embellished"],
+  ["brocade", "Brocade / Jacquard"],
+  ["leather", "Leather / Faux Leather"],
+  ["stretch", "Spandex / Stretch"],
+  ["lining", "Interlining / Lining"],
+  ["trims", "Trims & Notions"],
+  ["deadstock", "Deadstock"],
+  ["sustainable", "Sustainable"],
+] as const;
+
+export const FABRIC_USES = [
+  ["dress", "Dresses"],
+  ["streetwear", "Streetwear / Tees / Hoodies"],
+  ["suiting", "Suiting & Tailoring"],
+  ["outerwear", "Outerwear / Coats"],
+  ["active", "Activewear / Swim"],
+  ["bridal", "Bridal / Formal"],
+  ["home", "Home / Upholstery"],
+] as const;
+
+export const FABRIC_PLACES = [
+  ["nyc", "NYC Garment District"],
+  ["la", "LA"],
+  ["us", "US"],
+  ["europe", "Europe"],
+  ["online", "Online"],
+] as const;
+
+export const STORE_TYPES = [
+  ["wholesale", "Wholesale"],
+  ["retail", "Retail"],
+  ["deadstock", "Deadstock"],
+  ["swatch", "Swatch-friendly"],
+] as const;
+
+export const STAGES = [
+  ["designers", "Ideation & Tech Packs"],
+  ["pattern_makers", "Pattern Making"],
+  ["graders", "Grading & Marking"],
+  ["sample_makers", "Sample Making / Prototyping"],
+  ["cmt", "Cut & Sew"],
+  ["fpp", "Full-Package Production (FPP)"],
+  ["finishing", "Finishing / QC / Packaging"],
+] as const;
+
+export const APPAREL = [
+  ["dress", "Dresses & Womenswear"],
+  ["streetwear", "Streetwear & Tees"],
+  ["active", "Activewear & Athleisure"],
+  ["swim", "Swimwear & Lingerie"],
+  ["outerwear", "Outerwear & Coats"],
+  ["denim", "Denim"],
+  ["knit", "Knitwear"],
+  ["suiting", "Suiting & Tailoring"],
+  ["leather", "Leather & Accessories"],
+] as const;
+
+export const MOQ_BANDS = [
+  ["prototype", "No Minimum / Prototypes"],
+  ["small", "Small Batch (1–50)"],
+  ["mid", "Mid-Run (50–300)"],
+  ["bulk", "Bulk (300+)"],
+] as const;
+
+export const MAKER_PLACES = [
+  ["nyc", "NYC Garment District"],
+  ["la", "Los Angeles"],
+  ["usa", "USA"],
+  ["europe", "Portugal / Europe"],
+  ["global", "Global"],
+] as const;
+
+export const LEAD_TIMES = [
+  ["ask", "Confirm with supplier"],
+  ["published", "Lead time published"],
+] as const;
+
+export const BADGES = [
+  ["verified", "Verified"],
+  ["usa", "Made in USA"],
+  ["sustainable", "Sustainable"],
+  ["low-moq", "Low MOQ"],
+] as const;
+
+const EUROPE = ["united kingdom", "italy", "portugal", "france", "spain", "germany", "netherlands", "belgium", "poland", "romania", "turkey", "greece"];
+
+export function supplierBlob(supplier: Supplier) {
+  return `${supplier.name} ${supplier.location} ${supplier.country} ${supplier.description} ${supplier.specialties.join(" ")} ${supplier.categories.join(" ")} ${supplier.moq} ${supplier.leadTime} ${supplier.terms}`.toLowerCase();
+}
+
+export function isFabricSupplier(supplier: Supplier) {
+  return FABRIC_ROLES.includes(supplier.role) || supplier.roles.some((role) => FABRIC_ROLES.includes(role));
+}
+
+export function isManufacturer(supplier: Supplier) {
+  return MANUFACTURER_ROLES.includes(supplier.role) || supplier.roles.some((role) => MANUFACTURER_ROLES.includes(role));
+}
+
+export function placeMatch(supplier: Supplier, place: string) {
+  if (place === "all") return true;
+  const blob = supplierBlob(supplier);
+  const country = supplier.country.toLowerCase();
+  if (place === "nyc") return /garment district|new york|\bnyc\b/.test(blob);
+  if (place === "la") return /los angeles|\bla\b/.test(blob);
+  if (place === "us" || place === "usa") return country === "united states" || /\busa\b|united states/.test(blob);
+  if (place === "europe") return EUROPE.some((name) => country.includes(name) || blob.includes(name));
+  if (place === "online") return country === "online" || /\bonline\b/.test(blob);
+  if (place === "global") return true;
+  return true;
+}
+
+export function fiberMatch(blob: string, fiber: string) {
+  if (fiber === "all") return true;
+  const patterns: Record<string, RegExp> = {
+    silk: /silk|chiffon|charmeuse|satin/,
+    cotton: /cotton|poplin|voile|shirting/,
+    linen: /linen/,
+    wool: /wool|tweed|suiting/,
+    denim: /denim/,
+    knit: /knit|jersey|fleece/,
+    velvet: /velvet/,
+    lace: /lace|embellish|sequin|embroider/,
+    brocade: /brocade|jacquard/,
+    leather: /leather/,
+    stretch: /stretch|spandex|lycra/,
+    lining: /lining|interlining|interfacing|bemberg/,
+    trims: /trim|button|zipper|notion|thread|label/,
+    deadstock: /deadstock/,
+    sustainable: /sustainab|organic|moodearth|gots|recycled/,
+  };
+  return patterns[fiber]?.test(blob) ?? blob.includes(fiber);
+}
+
+export function useMatch(blob: string, use: string) {
+  if (use === "all") return true;
+  const patterns: Record<string, RegExp> = {
+    dress: /dress|womenswear|skirt/,
+    streetwear: /streetwear|tee|hoodie|jersey|fleece/,
+    suiting: /suit|tailor|wool|blazer/,
+    outerwear: /outerwear|coat|jacket/,
+    active: /active|swim|athleisure|stretch/,
+    swim: /swim|lingerie/,
+    bridal: /bridal|formal|silk|lace/,
+    home: /upholster|drapery|home|chenille/,
+    denim: /denim/,
+    knit: /knit|jersey/,
+    leather: /leather|accessor/,
+  };
+  return patterns[use]?.test(blob) ?? false;
+}
+
+export function storeMatch(supplier: Supplier, store: string) {
+  if (store === "all") return true;
+  const blob = supplierBlob(supplier);
+  if (store === "wholesale") return /wholesale/.test(blob);
+  if (store === "retail") return /retail|yard|shop/.test(blob) || supplier.clothHunt;
+  if (store === "deadstock") return /deadstock/.test(blob);
+  if (store === "swatch") return /swatch|sample/.test(blob) || supplier.clothHunt;
+  return true;
+}
+
+export function moqBand(moq: string) {
+  const blob = moq.toLowerCase();
+  if (/no minimum|prototype|sample only|1\s*[-–]\s*\d/.test(blob)) return "prototype";
+  const numbers = [...blob.matchAll(/\d+/g)].map((match) => Number(match[0])).filter((n) => n > 0 && n < 100000);
+  const n = numbers[0];
+  if (n != null) {
+    if (n <= 1 && /no minimum|prototype/.test(blob)) return "prototype";
+    if (n <= 50) return "small";
+    if (n <= 300) return "mid";
+    return "bulk";
+  }
+  if (/small|low moq|small-buyer|small batch/.test(blob)) return "small";
+  if (/bulk|large/.test(blob)) return "bulk";
+  return "ask";
+}
+
+export function badgeMatch(supplier: Supplier, badge: string) {
+  if (badge === "all") return true;
+  const blob = supplierBlob(supplier);
+  if (badge === "verified") return supplier.verification === "verified_direct";
+  if (badge === "usa") return placeMatch(supplier, "usa");
+  if (badge === "sustainable") return /sustainab|organic|gots|recycled|ethical/.test(blob);
+  if (badge === "low-moq") return ["prototype", "small"].includes(moqBand(supplier.moq));
+  return true;
+}
+
+export function leadMatch(supplier: Supplier, lead: string) {
+  if (lead === "all") return true;
+  const blob = supplier.leadTime.toLowerCase();
+  const published = !/confirm|ask|check current|not published/.test(blob);
+  return lead === "published" ? published : !published;
+}
+
+export function priceValue(snapshot: string | null) {
+  const match = snapshot?.match(/\$(\d+(?:\.\d+)?)/);
+  return match ? Number(match[1]) : null;
+}
+
+export function capabilityLabels(supplier: Supplier) {
+  const labels = STAGES.filter(([role]) => supplier.role === role || supplier.roles.includes(role)).map(([, label]) => label);
+  return labels.length ? labels : supplier.categories.slice(0, 3);
+}
