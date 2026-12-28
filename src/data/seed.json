@@ -4,11 +4,11 @@
     "claude_artifact.txt"
   ],
   "counts": {
-    "clothHuntSuppliers": 35,
-    "clothHuntFabrics": 57,
+    "clothHuntSuppliers": 37,
+    "clothHuntFabrics": 68,
     "clothHuntTrims": 24,
     "artifactListingsImported": 261,
-    "suppliersTotal": 296
+    "suppliersTotal": 298
   },
   "suppliers": [
     {
@@ -96,8 +96,6 @@
       "image": null
     },
     {
-      "slug": "b-j-fabrics",
-      "name": "B&J Fabrics",
       "role": "fabric_sources",
       "roles": [
         "fabric_sources"
@@ -105,23 +103,26 @@
       "categories": [
         "Fabric"
       ],
-      "specialties": [
-        "Fine fabrics in New York's Garment District"
-      ],
-      "location": "New York, NY",
       "country": "United States",
-      "website": "https://bandjfabrics.com",
-      "phone": null,
-      "moq": "Sold by the yard / ask supplier",
+      "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "B&J Fabrics is a Cloth Hunt verified direct-link supplier. Fine fabrics in New York's Garment District. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://bandjfabrics.com",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "slug": "b-j-fabrics",
+      "name": "B&J Fabrics",
+      "specialties": [
+        "Fine textiles in the Garment District since 1940",
+        "Silks, cottons, linens, wools, velvet, lace, and Liberty of London"
+      ],
+      "location": "525 7th Ave, 2nd Floor, New York, NY 10018",
+      "website": "https://bandjfabrics.com",
+      "phone": "+1-212-354-8150",
+      "terms": "Free US shipping over $100",
+      "description": "B&J Fabrics has sold fine textiles in New York's Garment District since 1940, at 525 7th Ave, 2nd Floor, corner of 38th. The house carries over 20,000 textiles, including 5,200+ silks such as organza, jacquard, and suitings, 5,300+ cottons such as Japanese cotton, eyelet, shirting, and denim, 1,000+ linens, plus wools, tweeds, velvet, lace, brocade, Liberty of London, interfacings, and linings. Free US shipping over $100. Phone +1-212-354-8150. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Cloth Hunt curated library",
+      "sourceUrl": "https://bandjfabrics.com"
     },
     {
       "slug": "britex-fabrics",
@@ -292,36 +293,36 @@
       "image": null
     },
     {
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
+      ],
+      "categories": [
+        "Fabric",
+        "Trims"
+      ],
+      "country": "United States",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": true,
+      "image": null,
       "slug": "mood-fabrics",
       "name": "Mood Fabrics",
-      "role": "fabric_sources",
-      "roles": [
-        "fabric_sources"
-      ],
-      "categories": [
-        "Fabric"
-      ],
       "specialties": [
-        "Fashion fabrics, Garment District"
+        "Fashion fabrics, designer deadstock, and MoodEarth sustainable fabrics",
+        "Trims, buttons, notions, and swatches"
       ],
-      "location": "New York, NY",
-      "country": "United States",
-      "website": "https://moodfabrics.com",
-      "phone": null,
-      "moq": "Sold by the yard / ask supplier",
-      "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "Mood Fabrics is a Cloth Hunt verified direct-link supplier. Fashion fabrics, Garment District. Open the supplier site to confirm stock, price, and minimums.",
+      "location": "NYC Garment District, NY",
+      "website": "https://www.moodfabrics.com/",
+      "phone": "+1-855-630-6663",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Mood Fabrics is the flagship NYC and online fabric store in the Garment District. It offers fashion fabrics, designer deadstock, MoodEarth sustainable fabrics, trims, buttons, notions, and swatches. Contact: info@moodfabrics.com, +1-855-630-6663. Open the supplier site to confirm stock, price, and minimums.",
       "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://moodfabrics.com",
-      "verification": "verified_direct",
-      "verificationLabel": "Verified Direct",
-      "clothHunt": true,
-      "image": null
+      "sourceUrl": "https://www.moodfabrics.com/"
     },
     {
-      "slug": "metro-textiles-nyc",
-      "name": "Metro Textiles NYC",
       "role": "fabric_sources",
       "roles": [
         "fabric_sources"
@@ -329,23 +330,26 @@
       "categories": [
         "Fabric"
       ],
-      "specialties": [
-        "Fashion textiles"
-      ],
-      "location": "New York, NY",
       "country": "United States",
-      "website": "https://metrotextilesnyc.com",
-      "phone": null,
-      "moq": "Sold by the yard / ask supplier",
+      "moq": "Sold by the yard",
       "leadTime": "Check current stock and ship time on the supplier site",
-      "terms": "Direct retail or wholesale site from the Cloth Hunt library",
-      "description": "Metro Textiles NYC is a Cloth Hunt verified direct-link supplier. Fashion textiles. Open the supplier site to confirm stock, price, and minimums.",
-      "source": "Cloth Hunt curated library",
-      "sourceUrl": "https://metrotextilesnyc.com",
       "verification": "verified_direct",
       "verificationLabel": "Verified Direct",
       "clothHunt": true,
-      "image": null
+      "image": null,
+      "slug": "metro-textiles-nyc",
+      "name": "Metro Textiles NYC",
+      "specialties": [
+        "Designer deadstock and retail or wholesale fabrics",
+        "Cotton, linen, silk, Italian knits, fusible interlinings, and leather"
+      ],
+      "location": "265 W 37th St Rm 908, New York, NY 10018",
+      "website": "https://metrotextilesnyc.com/",
+      "phone": "(212) 209-0004",
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Metro Textiles NYC sells affordable Garment District designer deadstock and retail and wholesale fabrics, including cotton, linen, silk, Italian knits, fusible interlinings, and leather, with weekly new arrivals. 265 W 37th St Rm 908, New York, NY 10018. Phone (212) 209-0004. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Cloth Hunt curated library",
+      "sourceUrl": "https://metrotextilesnyc.com/"
     },
     {
       "slug": "loom-stars",
@@ -8914,6 +8918,65 @@
       "clothHunt": false,
       "image": null,
       "artifactKind": "locked"
+    },
+    {
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
+      ],
+      "categories": [
+        "Fabric"
+      ],
+      "country": "United States",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": true,
+      "image": null,
+      "slug": "fabric-house-nyc",
+      "name": "Fabric House NYC",
+      "specialties": [
+        "Online wholesale and retail fabric",
+        "NYC Garment District"
+      ],
+      "location": "NYC Garment District, NY",
+      "website": "https://fabrichousenyc.com",
+      "phone": null,
+      "terms": "Confirm current terms on the supplier site",
+      "description": "Fabric House NYC is an online wholesale and retail fabric store in the NYC Garment District. Online Fabric Store | Buy Wholesale & Save. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Supplier site",
+      "sourceUrl": "https://fabrichousenyc.com"
+    },
+    {
+      "role": "fabric_sources",
+      "roles": [
+        "fabric_sources"
+      ],
+      "categories": [
+        "Fabric",
+        "Trims"
+      ],
+      "country": "United States",
+      "moq": "Sold by the yard",
+      "leadTime": "Check current stock and ship time on the supplier site",
+      "verification": "verified_direct",
+      "verificationLabel": "Verified Direct",
+      "clothHunt": true,
+      "image": null,
+      "slug": "zarin-fabrics",
+      "name": "Zarin Fabrics",
+      "specialties": [
+        "Designer upholstery and drapery fabrics",
+        "Velvet, chenille, linen, statement prints, and decorative trims"
+      ],
+      "location": "New York, NY",
+      "website": "https://www.zarinfabrics.com/",
+      "phone": null,
+      "terms": "Fabric swatches starting at $1.50",
+      "description": "Zarin Fabrics has been a New York destination for designer upholstery fabrics, drapery fabrics, velvet, chenille, linen, statement prints, and decorative trims for over 80 years. Fabric swatches start at $1.50. Open the supplier site to confirm stock, price, and minimums.",
+      "source": "Supplier site",
+      "sourceUrl": "https://www.zarinfabrics.com/"
     }
   ],
   "fabrics": [
@@ -9711,6 +9774,160 @@
       "supplierHost": "fabrics-fabrics.com",
       "supplierSlug": "fabrics-fabrics",
       "fiberHint": "brocade",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-mood-cotton-fleece-backed-jersey",
+      "name": "Cotton Fleece Backed Jersey",
+      "url": "https://www.moodfabrics.com/",
+      "image": null,
+      "priceSnapshot": "$28.99/yd",
+      "note": null,
+      "supplierHost": "moodfabrics.com",
+      "supplierSlug": "mood-fabrics",
+      "fiberHint": "cotton",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-mood-exclusive-cotton-poplin",
+      "name": "Mood Exclusive Cotton Poplin",
+      "url": "https://www.moodfabrics.com/",
+      "image": null,
+      "priceSnapshot": "$18.99/yd",
+      "note": null,
+      "supplierHost": "moodfabrics.com",
+      "supplierSlug": "mood-fabrics",
+      "fiberHint": "cotton",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-mood-lightweight-faux-patent-leather",
+      "name": "Lightweight Faux Patent Leather",
+      "url": "https://www.moodfabrics.com/",
+      "image": null,
+      "priceSnapshot": "$25.99/yd",
+      "note": null,
+      "supplierHost": "moodfabrics.com",
+      "supplierSlug": "mood-fabrics",
+      "fiberHint": "faux leather",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-metro-stretch-silk-charmeuse-deep-navy-19mm",
+      "name": "Stretch Silk Charmeuse Deep Navy 19mm",
+      "url": "https://metrotextilesnyc.com/",
+      "image": null,
+      "priceSnapshot": "$39.50/yd",
+      "note": null,
+      "supplierHost": "metrotextilesnyc.com",
+      "supplierSlug": "metro-textiles-nyc",
+      "fiberHint": "silk",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-metro-lightweight-italian-cotton-voile-black",
+      "name": "Lightweight Italian Cotton Voile Black",
+      "url": "https://metrotextilesnyc.com/",
+      "image": null,
+      "priceSnapshot": "$23.50/yd",
+      "note": null,
+      "supplierHost": "metrotextilesnyc.com",
+      "supplierSlug": "metro-textiles-nyc",
+      "fiberHint": "cotton",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-metro-heather-textured-linen-black-white",
+      "name": "Heather Textured Linen Black/White",
+      "url": "https://metrotextilesnyc.com/",
+      "image": null,
+      "priceSnapshot": "$34.50/yd",
+      "note": null,
+      "supplierHost": "metrotextilesnyc.com",
+      "supplierSlug": "metro-textiles-nyc",
+      "fiberHint": "linen",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-metro-cotton-shirting-jet-black-wide",
+      "name": "Cotton Shirting Jet Black Wide",
+      "url": "https://metrotextilesnyc.com/",
+      "image": null,
+      "priceSnapshot": "$20.50/yd",
+      "note": null,
+      "supplierHost": "metrotextilesnyc.com",
+      "supplierSlug": "metro-textiles-nyc",
+      "fiberHint": "cotton",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-metro-lightweight-woven-fusible-interlining",
+      "name": "Lightweight Woven Fusible Interlining",
+      "url": "https://metrotextilesnyc.com/",
+      "image": null,
+      "priceSnapshot": "$6.00/yd",
+      "note": null,
+      "supplierHost": "metrotextilesnyc.com",
+      "supplierSlug": "metro-textiles-nyc",
+      "fiberHint": "interlining",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-zarin-india",
+      "name": "India",
+      "url": "https://www.zarinfabrics.com/",
+      "image": null,
+      "priceSnapshot": "$39.00/yd",
+      "note": null,
+      "supplierHost": "zarinfabrics.com",
+      "supplierSlug": "zarin-fabrics",
+      "fiberHint": "fabric",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-zarin-tameka",
+      "name": "Tameka",
+      "url": "https://www.zarinfabrics.com/",
+      "image": null,
+      "priceSnapshot": "$149.00/yd",
+      "note": null,
+      "supplierHost": "zarinfabrics.com",
+      "supplierSlug": "zarin-fabrics",
+      "fiberHint": "fabric",
+      "archive": false,
+      "slateDress": false,
+      "verification": "verified_direct"
+    },
+    {
+      "id": "fabric-zarin-nelson",
+      "name": "Nelson",
+      "url": "https://www.zarinfabrics.com/",
+      "image": null,
+      "priceSnapshot": "$45.00/yd",
+      "note": null,
+      "supplierHost": "zarinfabrics.com",
+      "supplierSlug": "zarin-fabrics",
+      "fiberHint": "fabric",
       "archive": false,
       "slateDress": false,
       "verification": "verified_direct"

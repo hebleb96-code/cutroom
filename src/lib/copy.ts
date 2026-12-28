@@ -14,6 +14,8 @@ const RETAILERS: Record<string, string> = {
   "marcytilton.com": "Marcy Tilton",
   "wearethefabricstore.com": "The Fabric Store",
   "metrotextilesnyc.com": "Metro Textiles",
+  "fabrichousenyc.com": "Fabric House NYC",
+  "zarinfabrics.com": "Zarin Fabrics",
   "bluemoonfabrics.com": "Blue Moon Fabrics",
   "fabricwholesaledirect.com": "Fabric Wholesale Direct",
   "fabworks.co.uk": "Fabworks",

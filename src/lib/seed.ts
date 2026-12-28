@@ -20,6 +20,7 @@ export async function ensureSeeded() {
 async function seedAll() {
   const existing = await sql<{ n: string }>("select count(*)::text as n from suppliers");
   if (Number(existing[0]?.n ?? 0) > 0) {
+    await refreshFeaturedSuppliers();
     await seedMarketplaceActivity();
     return;
   }
@@ -55,7 +56,52 @@ async function seedAll() {
     );
   }
 
+  await refreshFeaturedSuppliers();
   await seedMarketplaceActivity();
+}
+
+const FEATURED_SLUGS = new Set(["mood-fabrics", "b-j-fabrics", "fabric-house-nyc", "metro-textiles-nyc", "zarin-fabrics"]);
+
+async function refreshFeaturedSuppliers() {
+  for (const s of (seed.suppliers as SeedSupplier[]).filter((row) => FEATURED_SLUGS.has(row.slug))) {
+    await sql(
+      `insert into suppliers (
+        slug, name, role, roles, categories, specialties, location, country, website, phone,
+        moq, lead_time, terms, description, source, source_url, verification, verification_label, cloth_hunt
+      ) values ($1,$2,$3,$4::jsonb,$5::jsonb,$6::jsonb,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19)
+      on conflict (slug) do update set
+        name = excluded.name,
+        role = excluded.role,
+        roles = excluded.roles,
+        categories = excluded.categories,
+        specialties = excluded.specialties,
+        location = excluded.location,
+        country = excluded.country,
+        website = excluded.website,
+        phone = excluded.phone,
+        moq = excluded.moq,
+        lead_time = excluded.lead_time,
+        terms = excluded.terms,
+        description = excluded.description,
+        source = excluded.source,
+        source_url = excluded.source_url,
+        verification = excluded.verification,
+        verification_label = excluded.verification_label,
+        cloth_hunt = excluded.cloth_hunt`,
+      [
+        s.slug, s.name, s.role, JSON.stringify(s.roles), JSON.stringify(s.categories), JSON.stringify(s.specialties),
+        s.location, s.country, s.website, s.phone, s.moq, s.leadTime, s.terms, s.description, s.source, s.sourceUrl,
+        s.verification, s.verificationLabel, s.clothHunt,
+      ],
+    );
+  }
+  for (const f of seed.fabrics.filter((row) => row.supplierSlug && FEATURED_SLUGS.has(row.supplierSlug))) {
+    await sql(
+      `insert into fabrics (id, name, url, image, price_snapshot, note, supplier_host, supplier_slug, fiber_hint, archive, slate_dress, verification)
+       values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,'verified_direct') on conflict (id) do nothing`,
+      [f.id, f.name, f.url, f.image, f.priceSnapshot, f.note, f.supplierHost, f.supplierSlug, f.fiberHint, f.archive, f.slateDress],
+    );
+  }
 }
 
 async function seedMarketplaceActivity() {
