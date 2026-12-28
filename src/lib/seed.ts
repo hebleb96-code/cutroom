@@ -65,6 +65,8 @@ const FEATURED_SLUGS = new Set([
   "fabrics-fabrics", "butterfly-fabrics-nyc", "gray-lines-linen", "beckenstein-men-s-fabrics", "prime-fabrics", "diana-fabrics",
   "district-leathers", "mendel-goldberg-fabrics", "east-coast-trimming", "ms-schmalberg", "pacific-trimming", "sil-thread",
   "steinlauf-stoller", "toho-shoji", "tinsel-trading", "zipperstop", "fabric-house-nyc", "spandex-house",
+  "sample-mara-chen", "sample-owen-park", "sample-lina-voss", "sample-ade-rahman", "sample-june-ito",
+  "sample-noor-ellis", "sample-priya-shah", "sample-leo-martin",
 ]);
 
 async function refreshFeaturedSuppliers() {

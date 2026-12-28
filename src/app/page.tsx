@@ -72,6 +72,11 @@ export default async function HomePage() {
               <h3>Manufacturers</h3>
               <p>Pattern rooms, sample rooms, cut-and-sew, and full-package factories.</p>
             </Link>
+            <Link className="entry-card" href="/designers">
+              <img src={EDITORIAL.pattern} alt="" />
+              <h3>Designers</h3>
+              <p>Tech packs, fit, print, and collection design.</p>
+            </Link>
             <Link className="entry-card" href="/advisor">
               <img src={EDITORIAL.sample} alt="" />
               <h3>Fabric advisor</h3>

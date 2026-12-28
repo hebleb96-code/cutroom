@@ -8,7 +8,7 @@
     "clothHuntFabrics": 68,
     "clothHuntTrims": 24,
     "artifactListingsImported": 261,
-    "suppliersTotal": 310
+    "suppliersTotal": 318
   },
   "suppliers": [
     {
@@ -9775,6 +9775,271 @@
         "https://cdn.shopify.com/s/files/1/2134/5199/files/20261223_140336.jpg?v=1798073707",
         "https://cdn.shopify.com/s/files/1/2134/5199/files/20261223_142325.jpg?v=1798073285"
       ]
+    },
+    {
+      "slug": "sample-mara-chen",
+      "name": "Mara Chen Studio",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Dresses",
+        "Womenswear",
+        "Outerwear"
+      ],
+      "specialties": [
+        "Creative direction",
+        "Collection design",
+        "Tech packs",
+        "CAD flats"
+      ],
+      "location": "New York, NY",
+      "country": "United States",
+      "website": null,
+      "phone": null,
+      "moq": "Per tech pack \u00b7 from $650",
+      "leadTime": "10 days",
+      "terms": "Takes on emerging brands and small businesses.",
+      "description": "Sample profile. Creative direction and collection design for emerging womenswear. Takes on emerging brands and small businesses. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "sample-owen-park",
+      "name": "Owen Park Technical",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Streetwear",
+        "Tees",
+        "Hoodies"
+      ],
+      "specialties": [
+        "Technical design",
+        "Tech packs",
+        "Pattern and fit consulting"
+      ],
+      "location": "Los Angeles, CA",
+      "country": "United States",
+      "website": null,
+      "phone": null,
+      "moq": "Per style \u00b7 from $480",
+      "leadTime": "7 days",
+      "terms": "Takes on small businesses and established brands.",
+      "description": "Sample profile. Technical design and graded tech packs for streetwear. Takes on small businesses and established brands. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "sample-lina-voss",
+      "name": "Lina Voss 3D",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Activewear",
+        "Dresses",
+        "Knitwear"
+      ],
+      "specialties": [
+        "3D fashion",
+        "CLO3D",
+        "Browzwear",
+        "Tech packs"
+      ],
+      "location": "Online",
+      "country": "Online",
+      "website": null,
+      "phone": null,
+      "moq": "Hourly rate \u00b7 from $95",
+      "leadTime": "5 days",
+      "terms": "Takes on emerging brands and established brands.",
+      "description": "Sample profile. CLO3D and Browzwear sampling before the first physical proto. Takes on emerging brands and established brands. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "sample-ade-rahman",
+      "name": "Ade Rahman Print",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Dresses",
+        "Streetwear",
+        "Accessories"
+      ],
+      "specialties": [
+        "Print and graphic",
+        "Textile design",
+        "Collection design"
+      ],
+      "location": "London",
+      "country": "Unspecified",
+      "website": null,
+      "phone": null,
+      "moq": "Per style \u00b7 from $520",
+      "leadTime": "14 days",
+      "terms": "Takes on small businesses.",
+      "description": "Sample profile. Print and textile design for small capsule collections. Takes on small businesses. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "sample-june-ito",
+      "name": "June Ito Fit",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Suiting",
+        "Tailoring",
+        "Outerwear"
+      ],
+      "specialties": [
+        "Pattern and fit consulting",
+        "Technical design"
+      ],
+      "location": "New York, NY",
+      "country": "United States",
+      "website": null,
+      "phone": null,
+      "moq": "Hourly rate \u00b7 from $110",
+      "leadTime": "6 days",
+      "terms": "Takes on established brands and small businesses.",
+      "description": "Sample profile. Pattern and fit consulting for tailored jackets and trousers. Takes on established brands and small businesses. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "sample-noor-ellis",
+      "name": "Noor Ellis Deadstock",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Dresses",
+        "Streetwear",
+        "Knitwear"
+      ],
+      "specialties": [
+        "Sustainable design",
+        "Deadstock design",
+        "Collection design"
+      ],
+      "location": "Portland, OR",
+      "country": "United States",
+      "website": null,
+      "phone": null,
+      "moq": "Full collection retainer \u00b7 from $2400",
+      "leadTime": "21 days",
+      "terms": "Takes on emerging brands and small businesses.",
+      "description": "Sample profile. Sustainable and deadstock design for small brands. Takes on emerging brands and small businesses. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "sample-priya-shah",
+      "name": "Priya Shah Bridal",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Bridal",
+        "Eveningwear",
+        "Dresses"
+      ],
+      "specialties": [
+        "Creative direction",
+        "Tech packs",
+        "Pattern and fit consulting"
+      ],
+      "location": "Chicago, IL",
+      "country": "United States",
+      "website": null,
+      "phone": null,
+      "moq": "Per style \u00b7 from $900",
+      "leadTime": "18 days",
+      "terms": "Takes on small businesses and established brands.",
+      "description": "Sample profile. Bridal and eveningwear design with tech packs and fittings. Takes on small businesses and established brands. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "sample-leo-martin",
+      "name": "Leo Martin Knits",
+      "role": "designers",
+      "roles": [
+        "designers"
+      ],
+      "categories": [
+        "Knitwear",
+        "Sweaters",
+        "Activewear"
+      ],
+      "specialties": [
+        "Technical design",
+        "Tech packs",
+        "3D fashion"
+      ],
+      "location": "Philadelphia, PA",
+      "country": "United States",
+      "website": null,
+      "phone": null,
+      "moq": "Per tech pack \u00b7 from $700",
+      "leadTime": "12 days",
+      "terms": "Takes on emerging brands.",
+      "description": "Sample profile. Knitwear and sweater development from sketch to tech pack. Takes on emerging brands. This is an example marketplace profile, not an external business listing. No website or phone is published.",
+      "source": "CutRoom sample designer profile",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
     }
   ],
   "fabrics": [

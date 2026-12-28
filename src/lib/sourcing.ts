@@ -1,7 +1,48 @@
 import type { RoleId, Supplier } from "./types";
 
 export const FABRIC_ROLES: RoleId[] = ["fabric_sources", "fabric_sourcers", "trim_sources"];
-export const MANUFACTURER_ROLES: RoleId[] = ["designers", "pattern_makers", "graders", "sample_makers", "fpp", "cmt", "finishing"];
+export const MANUFACTURER_ROLES: RoleId[] = ["pattern_makers", "graders", "sample_makers", "fpp", "cmt", "finishing"];
+
+export const DESIGN_SPECIALTIES = [
+  ["creative", "Creative Direction & Collection Design"],
+  ["technical", "Technical Design & Tech Packs"],
+  ["3d", "3D Fashion (CLO3D / Browzwear)"],
+  ["print", "Print & Graphic / Textile Design"],
+  ["pattern", "Pattern & Fit Consulting"],
+  ["sustainable", "Sustainable / Deadstock Design"],
+] as const;
+
+export const DESIGN_APPAREL = [
+  ["dress", "Dresses & Womenswear"],
+  ["streetwear", "Streetwear & Tees"],
+  ["active", "Activewear & Athleisure"],
+  ["outerwear", "Outerwear & Coats"],
+  ["denim", "Denim"],
+  ["knit", "Knitwear & Sweaters"],
+  ["suiting", "Suiting & Tailoring"],
+  ["swim", "Swimwear & Lingerie"],
+  ["bridal", "Bridal & Eveningwear"],
+  ["leather", "Accessories"],
+] as const;
+
+export const ENGAGEMENTS = [
+  ["tech-pack", "Per Tech Pack"],
+  ["style", "Per Style / Capsule"],
+  ["hourly", "Hourly Rate"],
+  ["retainer", "Full Collection Retainer"],
+] as const;
+
+export const CLIENT_FIT = [
+  ["emerging", "Emerging Brands / Beginners"],
+  ["small", "Small Businesses"],
+  ["established", "Established Brands"],
+] as const;
+
+export const SORTS = [
+  ["featured", "Featured"],
+  ["rate", "Rate Low-High"],
+  ["lead", "Lead Time"],
+] as const;
 
 export const FIBERS = [
   ["silk", "Silk"],
@@ -47,7 +88,6 @@ export const STORE_TYPES = [
 ] as const;
 
 export const STAGES = [
-  ["designers", "Ideation & Tech Packs"],
   ["pattern_makers", "Pattern Making"],
   ["graders", "Grading & Marking"],
   ["sample_makers", "Sample Making / Prototyping"],
@@ -106,7 +146,61 @@ export function isFabricSupplier(supplier: Supplier) {
 }
 
 export function isManufacturer(supplier: Supplier) {
+  if (supplier.role === "designers") return false;
   return MANUFACTURER_ROLES.includes(supplier.role) || supplier.roles.some((role) => MANUFACTURER_ROLES.includes(role));
+}
+
+export function isDesigner(supplier: Supplier) {
+  return supplier.role === "designers" || supplier.roles.includes("designers");
+}
+
+export function designSpecialtyMatch(blob: string, specialty: string) {
+  if (specialty === "all") return true;
+  const patterns: Record<string, RegExp> = {
+    creative: /creative direction|collection design|fashion design/,
+    technical: /tech pack|technical design/,
+    "3d": /clo3d|browzwear|3d fashion|3d/,
+    print: /print|graphic|textile design/,
+    pattern: /pattern|fit consult/,
+    sustainable: /sustainab|deadstock/,
+  };
+  return patterns[specialty]?.test(blob) ?? false;
+}
+
+export function engagementMatch(blob: string, engagement: string) {
+  if (engagement === "all") return true;
+  const patterns: Record<string, RegExp> = {
+    "tech-pack": /tech pack/,
+    style: /per style|capsule/,
+    hourly: /hourly/,
+    retainer: /retainer|collection/,
+  };
+  return patterns[engagement]?.test(blob) ?? false;
+}
+
+export function clientFitMatch(blob: string, fit: string) {
+  if (fit === "all") return true;
+  const patterns: Record<string, RegExp> = {
+    emerging: /emerging|beginner/,
+    small: /small business/,
+    established: /established/,
+  };
+  return patterns[fit]?.test(blob) ?? false;
+}
+
+export function rateValue(supplier: Supplier) {
+  const match = `${supplier.moq} ${supplier.terms}`.match(/\$(\d+(?:\.\d+)?)/);
+  return match ? Number(match[1]) : null;
+}
+
+export function leadDays(supplier: Supplier) {
+  const match = supplier.leadTime.match(/(\d+)/);
+  return match ? Number(match[1]) : null;
+}
+
+export function pillList(items: string[], limit = 3) {
+  const clean = items.map((item) => item.trim()).filter(Boolean);
+  return { shown: clean.slice(0, limit), extra: Math.max(0, clean.length - limit) };
 }
 
 export function placeMatch(supplier: Supplier, place: string) {

@@ -8,6 +8,7 @@ const links = [
   ["/", "Home"],
   ["/fabrics", "Fabrics"],
   ["/manufacturers", "Manufacturers"],
+  ["/designers", "Designers"],
   ["/advisor", "Advisor"],
   ["/studio", "Studio"],
   ["/jobs", "Post a project"],

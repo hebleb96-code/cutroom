@@ -1,7 +1,7 @@
 import { MarketplaceClient } from "@/components/MarketplaceClient";
 import { listSuppliers } from "@/lib/catalog";
 import { sql } from "@/lib/db";
-import { EDITORIAL, editorialForListing, swatchForFabric, swatchesForSupplier } from "@/lib/media";
+import { editorialForListing, swatchForFabric, swatchesForSupplier } from "@/lib/media";
 import { ensureSeeded } from "@/lib/seed";
 
 export async function CatalogPage({
@@ -9,10 +9,10 @@ export async function CatalogPage({
   section,
 }: {
   params: Record<string, string | undefined>;
-  section: "fabrics" | "manufacturers";
+  section: "fabrics" | "manufacturers" | "designers";
 }) {
-  const suppliers = await listSuppliers({});
   await ensureSeeded();
+  const suppliers = await listSuppliers({});
   const fabrics = await sql<{ id: string; name: string; url: string; price_snapshot: string | null; fiber_hint: string; archive: boolean; supplier_slug: string | null; supplier_host: string | null }>(
     "select id, name, url, price_snapshot, fiber_hint, archive, supplier_slug, supplier_host from fabrics order by name",
   );
@@ -32,31 +32,15 @@ export async function CatalogPage({
       : [...new Set([...swatchesForSupplier(supplier.slug), ...(fabricShots.get(supplier.slug) ?? [])])].slice(0, 3);
     return [supplier.slug, shots.length ? shots : [editorialForListing(supplier.role, supplier.categories)]];
   }));
-  const manufacturers = section === "manufacturers";
-
   return (
     <main>
-      <section className="page-hero">
-        <img src={manufacturers ? EDITORIAL.sewing : EDITORIAL.bolts} alt={manufacturers ? "Sewing floor with industrial machines" : "Rolled fabric bolts in a mill"} />
-        <div className="scrim" />
-        <div className="wrap">
-          <h1>{manufacturers ? "Manufacturers" : "Fabrics"}</h1>
-          <p className="lede">
-            {manufacturers
-              ? "Pattern rooms, sample rooms, cut-and-sew factories, and finishing partners. Publish a brief, compare quotes, then connect."
-              : "Fabric houses, trim sources, and cloth from the CutRoom catalog. Filter by fiber, use, price, and place."}
-          </p>
-        </div>
-      </section>
-      <div className="wrap page">
-        <MarketplaceClient
+      <MarketplaceClient
           initial={{ ...params, section, tab: params.tab ?? section }}
           suppliers={suppliers}
           fabrics={fabrics.map((fabric) => ({ ...fabric, swatch: swatchForFabric(fabric.id) }))}
           trims={trims}
           galleries={galleries}
         />
-      </div>
     </main>
   );
 }
