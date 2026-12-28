@@ -148,6 +148,7 @@ export function MarketplaceClient({
         ] as const).map(([id, label]) => (
           <button key={id} className={`pill ${tab === id ? "on" : ""}`} type="button" onClick={() => setTab(id)}>{label}</button>
         ))}
+        <Link className="pill" href="/advisor">Ask the fabric advisor</Link>
         <Link className="pill" href="/list">List a studio</Link>
       </div>
 

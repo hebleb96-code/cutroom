@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { TechFlat } from "@/components/TechFlat";
 import { PRESETS, type GarmentPlan } from "@/lib/garment";
@@ -104,6 +105,7 @@ export function StudioClient({ initialBrief }: { initialBrief: string }) {
 
   return (
     <div>
+      <p className="quiet" style={{ marginBottom: 12 }}><Link className="text-link" href="/advisor">Ask the fabric advisor before you lock the cloth</Link></p>
       <div className="ticket">
         <div className="chips" style={{ marginBottom: 12 }}>
           {PRESETS.map((preset) => (

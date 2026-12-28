@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { JobTicket } from "@/components/JobTicket";
 import { RoleIndex, SketchSlider, StageRail, SwatchRail, type RoleMeta } from "@/components/HomeEditorial";
 import { HeroPhoto } from "@/components/Motion";
@@ -55,6 +56,14 @@ export default async function HomePage() {
       <section className="band">
         <div className="wrap">
           <JobTicket />
+        </div>
+      </section>
+
+      <section className="band">
+        <div className="wrap">
+          <h2>Fabric advisor</h2>
+          <p className="lede">Say what you want to make, or add a photo. The desk matches cloth and suppliers from the catalog.</p>
+          <p style={{ marginTop: 18 }}><Link className="btn" href="/advisor">Ask the fabric advisor</Link></p>
         </div>
       </section>
 

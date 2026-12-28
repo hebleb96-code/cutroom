@@ -387,6 +387,23 @@ h1, h2, h3, .display { font-family: var(--font-serif), Georgia, serif; font-weig
   .listing:hover .media img, .swatch-card:hover img, .role-index:hover .role-frame img { transform: none; }
 }
 
+.advisor { display: grid; gap: 28px; }
+.advisor-desk { display: grid; gap: 18px; }
+.advisor .note { width: 100%; min-height: 110px; border: 0; background: transparent; resize: vertical; outline: none; font-size: 18px; }
+.advisor-drop { margin: 14px 0; border: 1px dashed var(--line); background: var(--chalk); padding: 12px; }
+.advisor-drop.on { border-color: var(--crimson); }
+.advisor-drop-btn { width: 100%; min-height: 88px; border: 0; background: transparent; cursor: pointer; text-align: left; color: var(--muted); }
+.advisor-preview { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: center; }
+.advisor-preview img { width: 120px; height: 150px; object-fit: cover; background: var(--paper); }
+.advisor-thread { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.advisor-thread li { border-top: 1px solid var(--line); padding-top: 10px; }
+.advisor-thread li.assistant p:last-child { font-family: var(--font-serif), Georgia, serif; font-size: 22px; line-height: 1.25; }
+.advisor-result h2 { font-size: clamp(32px, 4vw, 48px); margin: 18px 0 8px; }
+
+@media (max-width: 860px) {
+  .advisor-preview { grid-template-columns: 1fr; }
+}
+
 @media print {
   .site-header, .site-footer, .no-print { display: none !important; }
 }
