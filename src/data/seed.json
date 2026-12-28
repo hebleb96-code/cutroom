@@ -8,7 +8,7 @@
     "clothHuntFabrics": 68,
     "clothHuntTrims": 24,
     "artifactListingsImported": 261,
-    "suppliersTotal": 318
+    "suppliersTotal": 331
   },
   "suppliers": [
     {
@@ -10037,6 +10037,418 @@
       "sourceUrl": null,
       "verification": "unverified",
       "verificationLabel": "Sample profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-como-silk-room",
+      "name": "Como Silk Room",
+      "role": "cmt",
+      "roles": [
+        "cmt"
+      ],
+      "categories": [
+        "Silk dresses",
+        "Blouses",
+        "Luxury finishing"
+      ],
+      "specialties": [
+        "Cut and sew",
+        "Silk"
+      ],
+      "location": "Como, Italy",
+      "country": "Italy",
+      "website": null,
+      "phone": null,
+      "moq": "80 units",
+      "leadTime": "35 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Italian silk and dress production. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-prato-tailoring",
+      "name": "Prato Tailoring Bench",
+      "role": "fpp",
+      "roles": [
+        "fpp"
+      ],
+      "categories": [
+        "Tailoring",
+        "Knitwear",
+        "Leather"
+      ],
+      "specialties": [
+        "Full package",
+        "Tailoring"
+      ],
+      "location": "Prato, Italy",
+      "country": "Italy",
+      "website": null,
+      "phone": null,
+      "moq": "60 units",
+      "leadTime": "40 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Italian tailoring, knitwear, and leather. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-paris-atelier",
+      "name": "Paris Atelier Bench",
+      "role": "sample_makers",
+      "roles": [
+        "sample_makers"
+      ],
+      "categories": [
+        "Tailoring",
+        "Eveningwear",
+        "Samples"
+      ],
+      "specialties": [
+        "Sample making",
+        "Tailoring"
+      ],
+      "location": "Paris, France",
+      "country": "France",
+      "website": null,
+      "phone": null,
+      "moq": "20 units",
+      "leadTime": "28 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for French tailoring and sample rooms. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-lyon-knit",
+      "name": "Lyon Knit Studio",
+      "role": "cmt",
+      "roles": [
+        "cmt"
+      ],
+      "categories": [
+        "Knitwear",
+        "Jersey",
+        "Small runs"
+      ],
+      "specialties": [
+        "Cut and sew",
+        "Knitwear"
+      ],
+      "location": "Lyon, France",
+      "country": "France",
+      "website": null,
+      "phone": null,
+      "moq": "40 units",
+      "leadTime": "30 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for French knitwear. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-porto-jersey",
+      "name": "Porto Jersey Line",
+      "role": "cmt",
+      "roles": [
+        "cmt"
+      ],
+      "categories": [
+        "Jersey",
+        "Hoodies",
+        "Small batch"
+      ],
+      "specialties": [
+        "Cut and sew"
+      ],
+      "location": "Porto, Portugal",
+      "country": "Portugal",
+      "website": null,
+      "phone": null,
+      "moq": "50 units",
+      "leadTime": "30 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Portuguese jersey production. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-lima-pima",
+      "name": "Lima Pima Knits",
+      "role": "cmt",
+      "roles": [
+        "cmt"
+      ],
+      "categories": [
+        "Pima cotton",
+        "Tees",
+        "Jersey"
+      ],
+      "specialties": [
+        "Cut and sew",
+        "Pima cotton"
+      ],
+      "location": "Lima, Peru",
+      "country": "Peru",
+      "website": null,
+      "phone": null,
+      "moq": "100 units",
+      "leadTime": "32 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Peruvian Pima cotton knits. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-arequipa-alpaca",
+      "name": "Arequipa Fiber Room",
+      "role": "fpp",
+      "roles": [
+        "fpp"
+      ],
+      "categories": [
+        "Pima cotton",
+        "Knitwear",
+        "Alpaca blends"
+      ],
+      "specialties": [
+        "Full package"
+      ],
+      "location": "Arequipa, Peru",
+      "country": "Peru",
+      "website": null,
+      "phone": null,
+      "moq": "150 units",
+      "leadTime": "36 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Peruvian knitwear. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-medellin-active",
+      "name": "Medellin Active Line",
+      "role": "cmt",
+      "roles": [
+        "cmt"
+      ],
+      "categories": [
+        "Activewear",
+        "Swimwear",
+        "Performance knits"
+      ],
+      "specialties": [
+        "Cut and sew",
+        "Activewear"
+      ],
+      "location": "Medellin, Colombia",
+      "country": "Colombia",
+      "website": null,
+      "phone": null,
+      "moq": "120 units",
+      "leadTime": "30 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Colombian activewear. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-bogota-denim",
+      "name": "Bogota Denim Room",
+      "role": "fpp",
+      "roles": [
+        "fpp"
+      ],
+      "categories": [
+        "Denim",
+        "Jeans",
+        "Washes"
+      ],
+      "specialties": [
+        "Full package",
+        "Denim"
+      ],
+      "location": "Bogota, Colombia",
+      "country": "Colombia",
+      "website": null,
+      "phone": null,
+      "moq": "200 units",
+      "leadTime": "38 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Colombian denim. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-puebla-denim",
+      "name": "Puebla Denim Line",
+      "role": "cmt",
+      "roles": [
+        "cmt"
+      ],
+      "categories": [
+        "Denim",
+        "Jeans",
+        "Workwear"
+      ],
+      "specialties": [
+        "Cut and sew",
+        "Denim"
+      ],
+      "location": "Puebla, Mexico",
+      "country": "Mexico",
+      "website": null,
+      "phone": null,
+      "moq": "150 units",
+      "leadTime": "28 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Mexican denim. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-guadalajara-active",
+      "name": "Guadalajara Active Sew",
+      "role": "fpp",
+      "roles": [
+        "fpp"
+      ],
+      "categories": [
+        "Activewear",
+        "Tees",
+        "Nearshore"
+      ],
+      "specialties": [
+        "Full package",
+        "Activewear"
+      ],
+      "location": "Guadalajara, Mexico",
+      "country": "Mexico",
+      "website": null,
+      "phone": null,
+      "moq": "100 units",
+      "leadTime": "26 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Mexican activewear and faster US transit. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-izmir-volume",
+      "name": "Izmir Volume Sew",
+      "role": "fpp",
+      "roles": [
+        "fpp"
+      ],
+      "categories": [
+        "Denim",
+        "Jersey",
+        "Larger runs"
+      ],
+      "specialties": [
+        "Full package"
+      ],
+      "location": "Izmir, Turkey",
+      "country": "Turkey",
+      "website": null,
+      "phone": null,
+      "moq": "300 units",
+      "leadTime": "35 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Turkish higher-volume production. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-guangzhou-run",
+      "name": "Guangzhou Run Floor",
+      "role": "fpp",
+      "roles": [
+        "fpp"
+      ],
+      "categories": [
+        "High volume",
+        "Outerwear",
+        "Knits"
+      ],
+      "specialties": [
+        "Full package"
+      ],
+      "location": "Guangzhou, China",
+      "country": "China",
+      "website": null,
+      "phone": null,
+      "moq": "500 units",
+      "leadTime": "34 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Chinese higher-volume production. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
       "clothHunt": false,
       "image": null,
       "photos": []

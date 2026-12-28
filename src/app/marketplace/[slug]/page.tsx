@@ -72,7 +72,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
           <div className="supplier-hero">
             <div className="media tall"><img src={gallery[0] ?? EDITORIAL.sewing} alt="" /></div>
             <div>
-              <p className="meta"><i />{supplier.verificationLabel === "Sample profile" ? "Sample profile" : standingLine(supplier.verification)}</p>
+              <p className="meta"><i />{supplier.verificationLabel === "Sample profile" || supplier.verificationLabel === "Example profile" ? supplier.verificationLabel : standingLine(supplier.verification)}</p>
               <h1>{supplier.name}</h1>
               <p className="lede">{specialtyLine(supplier)}</p>
               {maker || designer ? <div className="cap-pills">{(designer ? supplier.specialties : capabilityLabels(supplier)).map((label) => <span key={label}>{label}</span>)}</div> : null}

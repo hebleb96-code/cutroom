@@ -123,6 +123,29 @@ export const MAKER_PLACES = [
   ["global", "Global"],
 ] as const;
 
+export const MAKER_COUNTRIES = [
+  ["usa", "USA Domestic"],
+  ["nyc", "NYC Garment District"],
+  ["la", "Los Angeles"],
+  ["italy", "Italy"],
+  ["portugal", "Portugal"],
+  ["france", "France"],
+  ["peru", "Peru"],
+  ["colombia", "Colombia"],
+  ["mexico", "Mexico"],
+  ["turkey", "Turkey"],
+  ["india", "India"],
+  ["vietnam", "Vietnam"],
+  ["china", "China"],
+] as const;
+
+export const MAKER_TIERS = [
+  ["usa", "USA Domestic — fast turnaround, low MOQ, $0 import tariff"],
+  ["europe", "High-End / European Luxury — Italy, Portugal, France"],
+  ["nearshore", "Nearshore / FTA — Peru, Colombia, Mexico"],
+  ["volume", "Affordable / High-Volume — Turkey, India, Vietnam, China"],
+] as const;
+
 export const LEAD_TIMES = [
   ["ask", "Confirm with supplier"],
   ["published", "Lead time published"],
@@ -213,6 +236,26 @@ export function placeMatch(supplier: Supplier, place: string) {
   if (place === "europe") return EUROPE.some((name) => country.includes(name) || blob.includes(name));
   if (place === "online") return country === "online" || /\bonline\b/.test(blob);
   if (place === "global") return true;
+  return true;
+}
+
+export function makerCountryMatch(supplier: Supplier, country: string) {
+  if (country === "all") return true;
+  const blob = supplierBlob(supplier);
+  const name = supplier.country.toLowerCase();
+  if (country === "usa") return name === "united states" || /\busa\b|united states/.test(blob);
+  if (country === "nyc") return /garment district|new york|\bnyc\b/.test(blob);
+  if (country === "la") return /los angeles|\bla\b/.test(blob);
+  return name === country || blob.includes(country);
+}
+
+export function makerTierMatch(supplier: Supplier, tier: string) {
+  if (tier === "all") return true;
+  const name = supplier.country.toLowerCase();
+  if (tier === "usa") return makerCountryMatch(supplier, "usa");
+  if (tier === "europe") return ["italy", "portugal", "france"].includes(name);
+  if (tier === "nearshore") return ["peru", "colombia", "mexico"].includes(name);
+  if (tier === "volume") return ["turkey", "india", "vietnam", "china"].includes(name);
   return true;
 }
 

@@ -67,6 +67,10 @@ const FEATURED_SLUGS = new Set([
   "steinlauf-stoller", "toho-shoji", "tinsel-trading", "zipperstop", "fabric-house-nyc", "spandex-house",
   "sample-mara-chen", "sample-owen-park", "sample-lina-voss", "sample-ade-rahman", "sample-june-ito",
   "sample-noor-ellis", "sample-priya-shah", "sample-leo-martin",
+  "example-como-silk-room", "example-prato-tailoring", "example-paris-atelier", "example-lyon-knit",
+  "example-porto-jersey", "example-lima-pima", "example-arequipa-alpaca", "example-medellin-active",
+  "example-bogota-denim", "example-puebla-denim", "example-guadalajara-active", "example-izmir-volume",
+  "example-guangzhou-run",
 ]);
 
 async function refreshFeaturedSuppliers() {

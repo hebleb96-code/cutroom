@@ -19,7 +19,9 @@ import {
   FABRIC_USES,
   FIBERS,
   LEAD_TIMES,
+  MAKER_COUNTRIES,
   MAKER_PLACES,
+  MAKER_TIERS,
   MOQ_BANDS,
   SORTS,
   STAGES,
@@ -35,6 +37,8 @@ import {
   isManufacturer,
   leadDays,
   leadMatch,
+  makerCountryMatch,
+  makerTierMatch,
   moqBand,
   pillList,
   placeMatch,
@@ -117,6 +121,7 @@ export function MarketplaceClient({
   const [apparel, setApparel] = useState("all");
   const [moq, setMoq] = useState("all");
   const [makerPlace, setMakerPlace] = useState("all");
+  const [makerTier, setMakerTier] = useState("all");
   const [lead, setLead] = useState("all");
   const [badge, setBadge] = useState("all");
   const [designSpecialty, setDesignSpecialty] = useState("all");
@@ -193,11 +198,12 @@ export function MarketplaceClient({
     if (stage !== "all" && supplier.role !== stage && !supplier.roles.includes(stage as Supplier["role"])) return false;
     if (apparel !== "all" && !useMatch(blob, apparel)) return false;
     if (moq !== "all" && moqBand(supplier.moq) !== moq) return false;
-    if (!placeMatch(supplier, makerPlace)) return false;
+    if (!makerCountryMatch(supplier, makerPlace)) return false;
+    if (!makerTierMatch(supplier, makerTier)) return false;
     if (!leadMatch(supplier, lead)) return false;
     if (!badgeMatch(supplier, badge)) return false;
     return true;
-  }), sort), [suppliers, q, stage, apparel, moq, makerPlace, lead, badge, vetted, sort, savedOnly, saved]);
+  }), sort), [suppliers, q, stage, apparel, moq, makerPlace, makerTier, lead, badge, vetted, sort, savedOnly, saved]);
 
   const designers = useMemo(() => sortSuppliers(suppliers.filter((supplier) => {
     if (!isDesigner(supplier)) return false;
@@ -281,10 +287,16 @@ export function MarketplaceClient({
           {MOQ_BANDS.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
         </select>
       </label>
-      <label className="filter-label">Location
+      <label className="filter-label">Country / Region
         <select value={makerPlace} onChange={(e) => setMakerPlace(e.target.value)}>
-          <option value="all">Any location</option>
-          {MAKER_PLACES.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+          <option value="all">Any country</option>
+          {MAKER_COUNTRIES.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+        </select>
+      </label>
+      <label className="filter-label">Manufacturing Tier
+        <select value={makerTier} onChange={(e) => setMakerTier(e.target.value)}>
+          <option value="all">Any tier</option>
+          {MAKER_TIERS.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
         </select>
       </label>
       <label className="filter-label">Lead Time
@@ -506,6 +518,7 @@ export function MarketplaceClient({
                     <p className="meta"><i />{supplier.verification === "verified_direct" ? "Vetted" : "Manufacturer"}</p>
                     <h3><Link href={`/marketplace/${supplier.slug}`}>{supplier.name}</Link></h3>
                     <p className="small muted">{addressOf(supplier)}</p>
+                    {supplier.verificationLabel === "Example profile" ? <p className="small muted">Example profile</p> : null}
                     <p className="small">{supplier.specialties[0] || supplier.categories[0] || "Garment production"}</p>
                     <Pills label="Makes" items={supplier.categories} />
                     <Pills label="Process" items={capabilityLabels(supplier)} />

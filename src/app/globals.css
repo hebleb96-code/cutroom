@@ -463,6 +463,7 @@ h1, h2, h3, .display { font-family: var(--font-serif), Georgia, serif; font-weig
 
 @media (max-width: 860px) {
   .sourcing, .entry-cards, .cloth-examples, .detail-layout, .estimator-grid, .quote-grid { grid-template-columns: 1fr; }
+  .estimator-grid .ticket[style] { grid-column: auto; }
   .detail-aside { position: static; }
   .market-table { display: block; overflow-x: auto; }
   .filter-rail { position: static; }
