@@ -11,6 +11,7 @@ const links = [
   ["/designers", "Designers"],
   ["/advisor", "Advisor"],
   ["/studio", "Studio"],
+  ["/estimator", "Cost Estimator"],
   ["/jobs", "Post a project"],
   ["/projects", "Projects"],
   ["/learn", "Learn"],

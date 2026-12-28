@@ -10,6 +10,7 @@ import { telHref } from "@/lib/phone";
 import { EDITORIAL, editorialForListing, swatchForFabric, swatchesForSupplier } from "@/lib/media";
 import { httpUrl, jsonForScript } from "@/lib/public-json";
 import { ensureSeeded } from "@/lib/seed";
+import { designerEstimateRange, manufacturerEstimateRange } from "@/lib/estimator";
 import { capabilityLabels, isDesigner, isManufacturer } from "@/lib/sourcing";
 import { ROLES } from "@/lib/types";
 
@@ -114,6 +115,15 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
                 {fit.length ? <div className="chip-row">{fit.map((label) => <span key={label}>{label}</span>)}</div> : <p>Client fit not published.</p>}
               </section>
               <section style={{ marginTop: 22 }}>
+                <h2>Estimated ranges</h2>
+                {designer ? (
+                  <p>Estimated range, not a quote: tech pack {designerEstimateRange(supplier).techPack}; capsule {designerEstimateRange(supplier).capsule}.</p>
+                ) : (
+                  <p>Estimated range, not a quote: sample {manufacturerEstimateRange(supplier).sample}; cut and sew {manufacturerEstimateRange(supplier).unit}.</p>
+                )}
+                <p className="small muted">Industry benchmark estimates. Confirm the actual rate with the listing.</p>
+              </section>
+              <section style={{ marginTop: 22 }}>
                 <h2>Opening hours</h2>
                 <p>{hours === supplier.description ? "See the listing note." : hours}</p>
               </section>
@@ -148,6 +158,8 @@ export default async function SupplierPage({ params }: { params: Promise<{ slug:
           <aside className="detail-aside">
             <h2>{designer ? "Work with this designer" : "Work with this manufacturer"}</h2>
             <p className="small muted">{supplier.moq} · {supplier.leadTime}</p>
+            <p className="small muted">{designer ? `Estimated tech pack ${designerEstimateRange(supplier).techPack}` : `Estimated cut and sew ${manufacturerEstimateRange(supplier).unit}`}</p>
+            <p style={{ marginTop: 8 }}><Link className="text-link" href="/estimator">Open the cost estimator</Link></p>
             <div className="row-actions" style={{ marginTop: 12 }}>
               <SaveButton slug={supplier.slug} label="Save for later" />
               <Link className="btn accent" href={`/jobs?partner=${encodeURIComponent(supplier.slug)}`}>{designer ? "Invite to Project" : "Request Quote"}</Link>

@@ -6,6 +6,7 @@ import { PhotoStrip } from "@/components/PhotoStrip";
 import { SaveButton } from "@/components/SaveButton";
 import { telHref } from "@/lib/phone";
 import { httpUrl } from "@/lib/public-json";
+import { designerEstimateRange, manufacturerEstimateRange } from "@/lib/estimator";
 import { EDITORIAL } from "@/lib/media";
 import {
   APPAREL,
@@ -509,6 +510,7 @@ export function MarketplaceClient({
                     <Pills label="Process" items={capabilityLabels(supplier)} />
                     <p className="spec small">MOQ {supplier.moq}</p>
                     <p className="small">Lead time {supplier.leadTime}</p>
+                    <p className="small muted">Estimated range · sample {manufacturerEstimateRange(supplier).sample} · cut and sew {manufacturerEstimateRange(supplier).unit}</p>
                     <div className="row-actions" style={{ marginTop: 10 }}>
                       <Link className="btn ghost" href={`/marketplace/${supplier.slug}`}>View</Link>
                       <Link className="btn accent" href={`/jobs?partner=${encodeURIComponent(supplier.slug)}`}>Invite to Project</Link>
@@ -549,6 +551,7 @@ export function MarketplaceClient({
                     <Pills label="Designs" items={supplier.categories} />
                     <Pills label="Services" items={supplier.specialties} />
                     <p className="spec small">{supplier.moq} · {supplier.leadTime}</p>
+                    <p className="small muted">Estimated range · tech pack {designerEstimateRange(supplier).techPack} · capsule {designerEstimateRange(supplier).capsule}</p>
                     <div className="row-actions" style={{ marginTop: 10 }}>
                       <Link className="btn ghost" href={`/marketplace/${supplier.slug}`}>View designer</Link>
                       <Link className="btn accent" href={`/jobs?partner=${encodeURIComponent(supplier.slug)}`}>Invite to Project</Link>

@@ -434,6 +434,9 @@ h1, h2, h3, .display { font-family: var(--font-serif), Georgia, serif; font-weig
 .save-btn.on { background: var(--cloth); color: var(--paper); border-color: var(--cloth); }
 .market-table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .market-table th, .market-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.estimator-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+.estimator-grid .ticket { display: grid; gap: 10px; }
+.estimate-line { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .detail-layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 28px; align-items: start; }
 .detail-aside { position: sticky; top: 92px; border: 1px solid var(--line); padding: 16px; }
 .chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -450,7 +453,7 @@ h1, h2, h3, .display { font-family: var(--font-serif), Georgia, serif; font-weig
 .cloth-examples img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--chalk); }
 
 @media (max-width: 860px) {
-  .sourcing, .entry-cards, .cloth-examples, .detail-layout { grid-template-columns: 1fr; }
+  .sourcing, .entry-cards, .cloth-examples, .detail-layout, .estimator-grid { grid-template-columns: 1fr; }
   .detail-aside { position: static; }
   .market-table { display: block; overflow-x: auto; }
   .filter-rail { position: static; }

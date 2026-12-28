@@ -10,6 +10,7 @@ CutRoom is a garment manufacturing marketplace and production workspace. Brands 
 
 ## What CutRoom is
 - Tool-first garment planning: /studio
+- Garment cost estimator: /estimator
 - Fabric advisor for cloth and supplier choice: /advisor
 - 10-role supplier and talent directory: /marketplace
 - Stage-aware job board: /jobs
@@ -31,6 +32,7 @@ CutRoom is a garment manufacturing marketplace and production workspace. Brands 
 ## Key pages
 - /
 - /studio
+- /estimator
 - /advisor
 - /marketplace
 - /jobs

@@ -16,6 +16,7 @@ export default async function StudioPage({ searchParams }: { searchParams: Promi
         </div>
       </section>
       <div className="wrap page">
+        <p className="quiet" style={{ marginBottom: 16 }}><a className="text-link" href="/estimator">Open the cost estimator</a> for garment, fabric, quantity, and region benchmarks.</p>
         <StudioClient initialBrief={params.brief ?? ""} />
       </div>
     </main>

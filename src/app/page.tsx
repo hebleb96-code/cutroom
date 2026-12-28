@@ -82,6 +82,11 @@ export default async function HomePage() {
               <h3>Fabric advisor</h3>
               <p>Describe the garment or add a photo, then match catalog cloth.</p>
             </Link>
+            <Link className="entry-card" href="/estimator">
+              <img src={EDITORIAL.sample} alt="" />
+              <h3>Cost Estimator</h3>
+              <p>Benchmark development, landed unit cost, and a production run.</p>
+            </Link>
             <Link className="entry-card" href="/jobs">
               <img src={EDITORIAL.pattern} alt="" />
               <h3>Post a project</h3>

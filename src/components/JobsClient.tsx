@@ -12,7 +12,7 @@ type Proposal = {
   id: string; supplier_name: string; unit_price: string; project_quote: string; sample_lead_days: number; bulk_lead_days: number; moq: string; pitch: string;
 };
 
-export function JobsClient({ jobs }: { jobs: Job[] }) {
+export function JobsClient({ jobs, prefill }: { jobs: Job[]; prefill?: { title?: string; garment?: string; qty?: string; budget?: string; brief?: string; region?: string } }) {
   const [role, setRole] = useState("all");
   const [postRole, setPostRole] = useState<RoleId>(ROLES[0].id);
   const [selected, setSelected] = useState(jobs.find((j) => j.id === "job-tee-cmt")?.id ?? jobs[0]?.id ?? "");
@@ -47,19 +47,20 @@ export function JobsClient({ jobs }: { jobs: Job[] }) {
         if (res.ok) location.reload();
       }}>
         <h2>Post a job</h2>
+        {prefill?.brief ? <p className="notice">This brief was filled from the cost estimator. The budget is an industry benchmark estimate, not a factory quote.</p> : null}
         <div className="studio-grid">
-          <div className="field"><label>Title</label><input name="title" required /></div>
-          <div className="field"><label>Stage</label><input name="stage" required placeholder="Sourcing, pattern, bulk" /></div>
-          <div className="field"><label>Garment</label><input name="garmentCategory" /></div>
-          <div className="field"><label>Budget</label><input name="budget" /></div>
-          <div className="field"><label>Target MOQ</label><input name="moq" /></div>
+          <div className="field"><label>Title</label><input name="title" required defaultValue={prefill?.title ?? ""} /></div>
+          <div className="field"><label>Stage</label><input name="stage" required placeholder="Sourcing, pattern, bulk" defaultValue={prefill?.brief ? "Bulk" : ""} /></div>
+          <div className="field"><label>Garment</label><input name="garmentCategory" defaultValue={prefill?.garment ?? ""} /></div>
+          <div className="field"><label>Budget</label><input name="budget" defaultValue={prefill?.budget ?? ""} /></div>
+          <div className="field"><label>Target MOQ</label><input name="moq" defaultValue={prefill?.qty ?? ""} /></div>
           <div className="field"><label>Milestone schedule</label><input name="milestones" placeholder="PP approval, then bulk, then AQL" /></div>
         </div>
         <p className="quiet">Role needed</p>
         <div style={{ marginBottom: 12 }}>
           <PillSelect label="Role" value={postRole} onChange={(value) => setPostRole(value as RoleId)} options={ROLES.map((r) => ({ value: r.id, label: r.label }))} />
         </div>
-        <div className="field"><label>Brief and tech pack notes</label><textarea className="note" name="description" rows={4} required /></div>
+        <div className="field"><label>Brief and tech pack notes</label><textarea className="note" name="description" rows={4} required defaultValue={prefill?.brief ?? ""} /></div>
         <button className="btn accent" type="submit">Post job</button>
         {status ? <p>{status}</p> : null}
       </form>

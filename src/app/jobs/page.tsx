@@ -5,7 +5,7 @@ import { ensureSeeded } from "@/lib/seed";
 
 export const dynamic = "force-dynamic";
 
-export default async function JobsPage({ searchParams }: { searchParams: Promise<{ partner?: string }> }) {
+export default async function JobsPage({ searchParams }: { searchParams: Promise<{ partner?: string; garment?: string; qty?: string; budget?: string; region?: string; title?: string; brief?: string }> }) {
   const params = await searchParams;
   await ensureSeeded();
   const partner = params.partner
@@ -26,7 +26,14 @@ export default async function JobsPage({ searchParams }: { searchParams: Promise
       </section>
       <div className="wrap page">
         {partner ? <p className="notice">Post the project brief, then invite {partner.name} to quote.</p> : null}
-        <JobsClient jobs={jobs} />
+        <JobsClient jobs={jobs} prefill={{
+          title: params.title,
+          garment: params.garment,
+          qty: params.qty,
+          budget: params.budget,
+          brief: params.brief,
+          region: params.region,
+        }} />
       </div>
     </main>
   );
