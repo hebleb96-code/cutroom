@@ -32,6 +32,7 @@ export const ORIGINS = [
   { id: "usa-la", label: "USA — LA", labor: 14, domestic: true, airKg: 1.4, seaKg: 1.4, makeDays: 20, airDays: 5, seaDays: 5, duty: "usa" },
   { id: "italy", label: "Italy", labor: 11, domestic: false, airKg: 7.8, seaKg: 2.3, makeDays: 32, airDays: 8, seaDays: 28, duty: "mfn" },
   { id: "portugal", label: "Portugal", labor: 9, domestic: false, airKg: 7.4, seaKg: 2.1, makeDays: 30, airDays: 8, seaDays: 26, duty: "mfn" },
+  { id: "kosovo", label: "Kosovo", labor: 7.4, domestic: false, airKg: 7.6, seaKg: 2.2, makeDays: 28, airDays: 9, seaDays: 28, duty: "kosovo" },
   { id: "mexico", label: "Mexico", labor: 6.5, domestic: false, airKg: 4.2, seaKg: 1.1, makeDays: 24, airDays: 6, seaDays: 14, duty: "fta" },
   { id: "peru", label: "Peru", labor: 6.2, domestic: false, airKg: 5.4, seaKg: 1.5, makeDays: 28, airDays: 8, seaDays: 20, duty: "fta" },
   { id: "colombia", label: "Colombia", labor: 6.4, domestic: false, airKg: 5.2, seaKg: 1.4, makeDays: 28, airDays: 7, seaDays: 18, duty: "fta" },
@@ -44,6 +45,7 @@ export const ORIGINS = [
 export const COMPARE_GROUPS = [
   { id: "usa", label: "USA (NYC/LA)", origins: ["usa-nyc", "usa-la"] },
   { id: "europe", label: "Portugal/Italy", origins: ["portugal", "italy"] },
+  { id: "kosovo", label: "Kosovo", origins: ["kosovo"] },
   { id: "nearshore", label: "Peru/Mexico", origins: ["peru", "mexico"] },
   { id: "asia", label: "Vietnam/India", origins: ["vietnam", "india"] },
   { id: "china", label: "China", origins: ["china"] },
@@ -216,6 +218,7 @@ function dutyNote(kind: string, rate: number) {
   if (kind === "usa") return "0% estimated US import tariff for domestic production.";
   if (kind === "fta") return "0% directional FTA estimate. Qualification depends on the trade agreement and yarn rules.";
   if (kind === "china") return `${pct} directional estimate: standard apparel duty plus an elevated Section 301 China estimate.`;
+  if (kind === "kosovo") return `${pct} directional standard apparel duty estimate for Kosovo. This estimate does not assume a US free-trade zero rate.`;
   return `${pct} directional standard apparel duty estimate.`;
 }
 
@@ -240,6 +243,7 @@ function regionFromSupplier(supplier: Supplier): RegionId {
   if (/new york|nyc|garment district/.test(blob)) return "nyc";
   if (/los angeles|\bla\b/.test(blob)) return "la";
   if (/portugal|italy|france|spain|united kingdom|europe|lisbon|london/.test(blob)) return "europe";
+  if (/kosovo|pristina|prizren/.test(blob)) return "europe";
   if (/mexico|peru|colombia|turkey|india|vietnam|china/.test(blob)) return "overseas";
   if (/united states|usa|california|texas|carolina|pennsylvania|oregon|illinois|minnesota/.test(blob) || supplier.country === "United States") return "usa";
   return "overseas";

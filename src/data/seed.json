@@ -8,7 +8,7 @@
     "clothHuntFabrics": 68,
     "clothHuntTrims": 24,
     "artifactListingsImported": 261,
-    "suppliersTotal": 331
+    "suppliersTotal": 333
   },
   "suppliers": [
     {
@@ -10445,6 +10445,71 @@
       "leadTime": "34 days",
       "terms": "Example benchmark profile. Confirm any real factory separately.",
       "description": "Example profile. Example profile for Chinese higher-volume production. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-pristina-sew",
+      "name": "Pristina Cut & Sew",
+      "role": "cmt",
+      "roles": [
+        "cmt"
+      ],
+      "categories": [
+        "Dresses",
+        "Outerwear",
+        "Small-to-mid runs"
+      ],
+      "specialties": [
+        "Cut and sew",
+        "Dresses",
+        "Outerwear"
+      ],
+      "location": "Pristina, Kosovo",
+      "country": "Kosovo",
+      "website": null,
+      "phone": null,
+      "moq": "40 units",
+      "leadTime": "28 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Pristina apparel cut-and-sew. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
+      "source": "CutRoom example manufacturing hub",
+      "sourceUrl": null,
+      "verification": "unverified",
+      "verificationLabel": "Example profile",
+      "clothHunt": false,
+      "image": null,
+      "photos": []
+    },
+    {
+      "slug": "example-prizren-tailor",
+      "name": "Prizren Tailoring Room",
+      "role": "fpp",
+      "roles": [
+        "fpp"
+      ],
+      "categories": [
+        "Tailoring",
+        "Dresses",
+        "Outerwear"
+      ],
+      "specialties": [
+        "Tailoring",
+        "Full package"
+      ],
+      "location": "Prizren, Kosovo",
+      "country": "Kosovo",
+      "website": null,
+      "phone": null,
+      "moq": "60 units",
+      "leadTime": "32 days",
+      "terms": "Example benchmark profile. Confirm any real factory separately.",
+      "description": "Example profile. Example profile for Prizren tailoring and small-to-mid outerwear runs. This is a benchmark marketplace profile, not a verified external business. No website or phone is published.",
       "source": "CutRoom example manufacturing hub",
       "sourceUrl": null,
       "verification": "unverified",

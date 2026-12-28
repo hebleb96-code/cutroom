@@ -70,7 +70,7 @@ const FEATURED_SLUGS = new Set([
   "example-como-silk-room", "example-prato-tailoring", "example-paris-atelier", "example-lyon-knit",
   "example-porto-jersey", "example-lima-pima", "example-arequipa-alpaca", "example-medellin-active",
   "example-bogota-denim", "example-puebla-denim", "example-guadalajara-active", "example-izmir-volume",
-  "example-guangzhou-run",
+  "example-guangzhou-run", "example-pristina-sew", "example-prizren-tailor",
 ]);
 
 async function refreshFeaturedSuppliers() {

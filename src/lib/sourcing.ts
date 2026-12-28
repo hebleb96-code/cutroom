@@ -130,6 +130,7 @@ export const MAKER_COUNTRIES = [
   ["italy", "Italy"],
   ["portugal", "Portugal"],
   ["france", "France"],
+  ["kosovo", "Kosovo"],
   ["peru", "Peru"],
   ["colombia", "Colombia"],
   ["mexico", "Mexico"],
@@ -142,6 +143,7 @@ export const MAKER_COUNTRIES = [
 export const MAKER_TIERS = [
   ["usa", "USA Domestic — fast turnaround, low MOQ, $0 import tariff"],
   ["europe", "High-End / European Luxury — Italy, Portugal, France"],
+  ["value-europe", "European Nearshore / Value Europe — Kosovo"],
   ["nearshore", "Nearshore / FTA — Peru, Colombia, Mexico"],
   ["volume", "Affordable / High-Volume — Turkey, India, Vietnam, China"],
 ] as const;
@@ -254,6 +256,7 @@ export function makerTierMatch(supplier: Supplier, tier: string) {
   const name = supplier.country.toLowerCase();
   if (tier === "usa") return makerCountryMatch(supplier, "usa");
   if (tier === "europe") return ["italy", "portugal", "france"].includes(name);
+  if (tier === "value-europe") return name === "kosovo";
   if (tier === "nearshore") return ["peru", "colombia", "mexico"].includes(name);
   if (tier === "volume") return ["turkey", "india", "vietnam", "china"].includes(name);
   return true;
